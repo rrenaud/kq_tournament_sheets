@@ -1,11 +1,11 @@
-# Links to the original Google Sheets stay local: the sheets themselves hold contact details
-# (emails, phones, payment handles) that were scrubbed from the CSVs here (scripts/scrub_pii.py).
-sheet_sources.csv
-sheets.tsv
+# Personal info stays off GitHub. The sheets themselves are public (links in sheets_index.csv);
+# what's excluded is anything that copies personal details out of them:
+#   hyperlinks scraped from inside the sheets (a few point at individuals' social profiles)
 challonge/sheet_links.csv
 cache/sheet_links/
-master_calendar/raw/
-# fetch log with request URLs
+#   full unscrubbed spreadsheet downloads (the CSVs here are scrubbed by scripts/scrub_pii.py)
+master_calendar/raw/*.xlsx
+# fetch log
 cache/index.jsonl
 __pycache__/
 *.pyc
