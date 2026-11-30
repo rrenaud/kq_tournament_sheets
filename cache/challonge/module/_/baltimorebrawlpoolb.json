@@ -1,0 +1,1522 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 7236971,
+      "state": "awaiting_review",
+      "tournament_type": "swiss",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": false,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2834226
+      ],
+      "admin_ids": [
+        2834226,
+        3701711
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7236971,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/7236971/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7236971,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/7236971/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7236971,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/7236971/rounds/new_or_edit?number=3&title=Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7236971,
+        "number": 4,
+        "title": "Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 4"
+        ],
+        "href": "/tournaments/7236971/rounds/new_or_edit?number=4&title=Round+4"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7236971,
+        "number": 5,
+        "title": "Round 5",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 5"
+        ],
+        "href": "/tournaments/7236971/rounds/new_or_edit?number=5&title=Round+5"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 173316196,
+          "tournament_id": 7236971,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104048988,
+            "seed": 1,
+            "display_name": "Hamsterdam",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314811,
+            "seed": 5,
+            "display_name": "This Gate Was Made For Me",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 104048988,
+          "loser_id": 103314811,
+          "md5": "e72a96de253f475e056dfaf872fe527f"
+        },
+        {
+          "id": 173316197,
+          "tournament_id": 7236971,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314807,
+            "seed": 2,
+            "display_name": "xtra guac",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314812,
+            "seed": 6,
+            "display_name": "Crisis Mode",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 103314807,
+          "loser_id": 103314812,
+          "md5": "f145024cb9a72babcaf31a24de160fd2"
+        },
+        {
+          "id": 173316198,
+          "tournament_id": 7236971,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314808,
+            "seed": 3,
+            "display_name": "Clawcix",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314813,
+            "seed": 7,
+            "display_name": "Bad Boys 4",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314808,
+          "loser_id": 103314813,
+          "md5": "3c8ce917683f13eb75c00ec86d5b5f95"
+        },
+        {
+          "id": 173316199,
+          "tournament_id": 7236971,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314809,
+            "seed": 4,
+            "display_name": "Queens Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314814,
+            "seed": 8,
+            "display_name": "Boo Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314809,
+          "loser_id": 103314814,
+          "md5": "7d62bbd0b250bb93033b3003f4774842"
+        }
+      ],
+      "2": [
+        {
+          "id": 173316200,
+          "tournament_id": 7236971,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314811,
+            "seed": 5,
+            "display_name": "This Gate Was Made For Me",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314812,
+            "seed": 6,
+            "display_name": "Crisis Mode",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 103314812,
+          "loser_id": 103314811,
+          "md5": "da980feef4b04f43c24ac746376b4473"
+        },
+        {
+          "id": 173316201,
+          "tournament_id": 7236971,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104049657,
+            "seed": 9,
+            "display_name": "BHGBees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314813,
+            "seed": 7,
+            "display_name": "Bad Boys 4",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 103314813,
+          "loser_id": 104049657,
+          "md5": "44b3a1b365fc9662d41c4b1943105c30"
+        },
+        {
+          "id": 173316202,
+          "tournament_id": 7236971,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314809,
+            "seed": 4,
+            "display_name": "Queens Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314807,
+            "seed": 2,
+            "display_name": "xtra guac",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 103314807,
+          "loser_id": 103314809,
+          "md5": "ae56aa3856c221484f85115107337f4b"
+        },
+        {
+          "id": 173316203,
+          "tournament_id": 7236971,
+          "identifier": 8,
+          "raw_identifier": "H",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104048988,
+            "seed": 1,
+            "display_name": "Hamsterdam",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314808,
+            "seed": 3,
+            "display_name": "Clawcix",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 103314808,
+          "loser_id": 104048988,
+          "md5": "ceac7977656de8c7737ca13bc159a3ba"
+        }
+      ],
+      "3": [
+        {
+          "id": 173316204,
+          "tournament_id": 7236971,
+          "identifier": 9,
+          "raw_identifier": "I",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314809,
+            "seed": 4,
+            "display_name": "Queens Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314813,
+            "seed": 7,
+            "display_name": "Bad Boys 4",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 103314813,
+          "loser_id": 103314809,
+          "md5": "4bc69886407cd724a3032f667e17640f"
+        },
+        {
+          "id": 173316205,
+          "tournament_id": 7236971,
+          "identifier": 10,
+          "raw_identifier": "J",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314812,
+            "seed": 6,
+            "display_name": "Crisis Mode",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 104048988,
+            "seed": 1,
+            "display_name": "Hamsterdam",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 104048988,
+          "loser_id": 103314812,
+          "md5": "f0aa4a535b5c42e0e1ea739cca257aa4"
+        },
+        {
+          "id": 173316206,
+          "tournament_id": 7236971,
+          "identifier": 11,
+          "raw_identifier": "K",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104049657,
+            "seed": 9,
+            "display_name": "BHGBees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314814,
+            "seed": 8,
+            "display_name": "Boo Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 103314814,
+          "loser_id": 104049657,
+          "md5": "4be75e10b5bc3a68a3edd78f8dd076fa"
+        },
+        {
+          "id": 173316207,
+          "tournament_id": 7236971,
+          "identifier": 12,
+          "raw_identifier": "L",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314808,
+            "seed": 3,
+            "display_name": "Clawcix",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314807,
+            "seed": 2,
+            "display_name": "xtra guac",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 103314808,
+          "loser_id": 103314807,
+          "md5": "fc10035450c3c100c9393bb124bbbfdc"
+        }
+      ],
+      "4": [
+        {
+          "id": 173316208,
+          "tournament_id": 7236971,
+          "identifier": 13,
+          "raw_identifier": "M",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314814,
+            "seed": 8,
+            "display_name": "Boo Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314813,
+            "seed": 7,
+            "display_name": "Bad Boys 4",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 103314813,
+          "loser_id": 103314814,
+          "md5": "beb478825dc2f8ca5b7fab02aa591ddd"
+        },
+        {
+          "id": 173316209,
+          "tournament_id": 7236971,
+          "identifier": 14,
+          "raw_identifier": "N",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314808,
+            "seed": 3,
+            "display_name": "Clawcix",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314812,
+            "seed": 6,
+            "display_name": "Crisis Mode",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314808,
+          "loser_id": 103314812,
+          "md5": "bd0ccbfcd2c041e8c9ae092217644b65"
+        },
+        {
+          "id": 173316210,
+          "tournament_id": 7236971,
+          "identifier": 15,
+          "raw_identifier": "O",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314811,
+            "seed": 5,
+            "display_name": "This Gate Was Made For Me",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 104049657,
+            "seed": 9,
+            "display_name": "BHGBees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314811,
+          "loser_id": 104049657,
+          "md5": "7e90c7da5cc1ef6a14826a8ad18a4994"
+        },
+        {
+          "id": 173316211,
+          "tournament_id": 7236971,
+          "identifier": 16,
+          "raw_identifier": "P",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104048988,
+            "seed": 1,
+            "display_name": "Hamsterdam",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314807,
+            "seed": 2,
+            "display_name": "xtra guac",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 104048988,
+          "loser_id": 103314807,
+          "md5": "fcbbc85cd95e480e51772a1d0eccc534"
+        }
+      ],
+      "5": [
+        {
+          "id": 173316212,
+          "tournament_id": 7236971,
+          "identifier": 17,
+          "raw_identifier": "Q",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314808,
+            "seed": 3,
+            "display_name": "Clawcix",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314809,
+            "seed": 4,
+            "display_name": "Queens Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314808,
+          "loser_id": 103314809,
+          "md5": "19bd43162799474468271546fa3a6f47"
+        },
+        {
+          "id": 173316213,
+          "tournament_id": 7236971,
+          "identifier": 18,
+          "raw_identifier": "R",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314807,
+            "seed": 2,
+            "display_name": "xtra guac",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 104049657,
+            "seed": 9,
+            "display_name": "BHGBees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314807,
+          "loser_id": 104049657,
+          "md5": "ace4a281db688178e1016d54157cd143"
+        },
+        {
+          "id": 173316214,
+          "tournament_id": 7236971,
+          "identifier": 19,
+          "raw_identifier": "S",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 103314811,
+            "seed": 5,
+            "display_name": "This Gate Was Made For Me",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314814,
+            "seed": 8,
+            "display_name": "Boo Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 103314811,
+          "loser_id": 103314814,
+          "md5": "992b39e6d07e0fad8f1179b77801edba"
+        },
+        {
+          "id": 173316215,
+          "tournament_id": 7236971,
+          "identifier": 20,
+          "raw_identifier": "T",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 104048988,
+            "seed": 1,
+            "display_name": "Hamsterdam",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 103314813,
+            "seed": 7,
+            "display_name": "Bad Boys 4",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 104048988,
+          "loser_id": 103314813,
+          "md5": "e8d9f027d4c1c155d34019f5bdbc686a"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

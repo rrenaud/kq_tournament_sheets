@@ -1,0 +1,532 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "DoubleEliminationBracketPlotter",
+    "tournament": {
+      "id": 18031621,
+      "state": "complete",
+      "tournament_type": "double elimination",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        551799,
+        3103637,
+        551799
+      ],
+      "admin_ids": [
+        551799,
+        3892854,
+        7341737,
+        3608416,
+        6646486,
+        3924655,
+        1973087,
+        3140107,
+        3103637,
+        551799,
+        909699,
+        3817182,
+        5069541,
+        5211018,
+        5421834,
+        5637199
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 18031621,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/18031621/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 18031621,
+        "number": 2,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/18031621/rounds/new_or_edit?number=2&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 18031621,
+        "number": 3,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/18031621/rounds/new_or_edit?number=3&title=Finals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 18031621,
+        "number": -1,
+        "title": "Losers Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 1"
+        ],
+        "href": "/tournaments/18031621/rounds/new_or_edit?number=-1&title=Losers+Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 18031621,
+        "number": -2,
+        "title": "Losers Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 2"
+        ],
+        "href": "/tournaments/18031621/rounds/new_or_edit?number=-2&title=Losers+Round+2"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 459146885,
+          "tournament_id": 18031621,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467501,
+            "seed": 1,
+            "display_name": "Bryan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6533",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467504,
+            "seed": 4,
+            "display_name": "Nathan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6531",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 295467501,
+          "loser_id": 295467504,
+          "md5": "da74457a6d9756af8b45ef28c8f85d90"
+        },
+        {
+          "id": 459146886,
+          "tournament_id": 18031621,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467502,
+            "seed": 2,
+            "display_name": "Guido",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6534",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467503,
+            "seed": 3,
+            "display_name": "Jon",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6532",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 295467503,
+          "loser_id": 295467502,
+          "md5": "3a6453e863e1d507f9d783cb8b8a0126"
+        }
+      ],
+      "2": [
+        {
+          "id": 459146887,
+          "tournament_id": 18031621,
+          "identifier": 4,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467501,
+            "seed": 1,
+            "display_name": "Bryan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6533",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467503,
+            "seed": 3,
+            "display_name": "Jon",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6532",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 295467503,
+          "loser_id": 295467501,
+          "md5": "5bc34a362ce5b2cb759224f702988b13"
+        }
+      ],
+      "-1": [
+        {
+          "id": 459146888,
+          "tournament_id": 18031621,
+          "identifier": 3,
+          "raw_identifier": "F",
+          "round": -1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467504,
+            "seed": 4,
+            "display_name": "Nathan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6531",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467502,
+            "seed": 2,
+            "display_name": "Guido",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6534",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": true,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 295467504,
+          "loser_id": 295467502,
+          "md5": "3240a716733d3708f550704afdb46215"
+        }
+      ],
+      "-2": [
+        {
+          "id": 459146889,
+          "tournament_id": 18031621,
+          "identifier": 5,
+          "raw_identifier": "G",
+          "round": -2,
+          "state": "complete",
+          "underway_at": "2026-06-03T08:38:52.984+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467501,
+            "seed": 1,
+            "display_name": "Bryan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6533",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467504,
+            "seed": 4,
+            "display_name": "Nathan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6531",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 4,
+          "player2_prereq_identifier": 3,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 295467501,
+          "loser_id": 295467504,
+          "md5": "56bba200e8ef6b13daf194b3b4a221fc"
+        }
+      ],
+      "3": [
+        {
+          "id": 459146890,
+          "tournament_id": 18031621,
+          "identifier": 6,
+          "raw_identifier": "D",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2026-06-03T08:49:58.211+07:00",
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 295467503,
+            "seed": 3,
+            "display_name": "Jon",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6532",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 295467501,
+            "seed": 1,
+            "display_name": "Bryan",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6533",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 4,
+          "player2_prereq_identifier": 5,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 295467503,
+          "loser_id": 295467501,
+          "md5": "b242ad56dfec5f83e44bd64f6a17d94c"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

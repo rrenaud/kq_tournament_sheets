@@ -1,0 +1,851 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 11439299,
+      "state": "awaiting_review",
+      "tournament_type": "round robin",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2676947,
+        6067283,
+        2127548,
+        2676947,
+        1771808
+      ],
+      "admin_ids": [
+        2676947,
+        3892854,
+        6067283,
+        1568704,
+        2476454,
+        2127548,
+        3416614,
+        2676947,
+        1771808
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11439299,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/11439299/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11439299,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/11439299/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11439299,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/11439299/rounds/new_or_edit?number=3&title=Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11439299,
+        "number": 4,
+        "title": "Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 4"
+        ],
+        "href": "/tournaments/11439299/rounds/new_or_edit?number=4&title=Round+4"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11439299,
+        "number": 5,
+        "title": "Round 5",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 5"
+        ],
+        "href": "/tournaments/11439299/rounds/new_or_edit?number=5&title=Round+5"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 282916114,
+          "tournament_id": 11439299,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945719,
+            "seed": 2,
+            "display_name": "Jesus Chroist",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945723,
+            "seed": 5,
+            "display_name": "Brownie Bear Bee Buddies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 175945723,
+          "loser_id": 175945719,
+          "md5": "bb99d81178635e8552763e95ad03d792"
+        },
+        {
+          "id": 282916115,
+          "tournament_id": 11439299,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945721,
+            "seed": 3,
+            "display_name": "Hard Reads are Empathy",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945722,
+            "seed": 4,
+            "display_name": "Need a Friend",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 175945722,
+          "loser_id": 175945721,
+          "md5": "8cdf6a466b4bfea90fa8f915588e2257"
+        }
+      ],
+      "2": [
+        {
+          "id": 282916116,
+          "tournament_id": 11439299,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945723,
+            "seed": 5,
+            "display_name": "Brownie Bear Bee Buddies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945721,
+            "seed": 3,
+            "display_name": "Hard Reads are Empathy",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 175945721,
+          "loser_id": 175945723,
+          "md5": "26db3bb073c5ad6e6418aec81ab07383"
+        },
+        {
+          "id": 282916117,
+          "tournament_id": 11439299,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945716,
+            "seed": 1,
+            "display_name": "Vegan Meat Tube",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945719,
+            "seed": 2,
+            "display_name": "Jesus Chroist",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 175945716,
+          "loser_id": 175945719,
+          "md5": "3bbefe82285978f73ac0782710463a84"
+        }
+      ],
+      "3": [
+        {
+          "id": 282916118,
+          "tournament_id": 11439299,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945721,
+            "seed": 3,
+            "display_name": "Hard Reads are Empathy",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945716,
+            "seed": 1,
+            "display_name": "Vegan Meat Tube",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 175945721,
+          "loser_id": 175945716,
+          "md5": "8754af17a18e899fd5fc6274194522d3"
+        },
+        {
+          "id": 282916119,
+          "tournament_id": 11439299,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945722,
+            "seed": 4,
+            "display_name": "Need a Friend",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945723,
+            "seed": 5,
+            "display_name": "Brownie Bear Bee Buddies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 175945722,
+          "loser_id": 175945723,
+          "md5": "3c9a374f9067bdfa857f1f470fc7ae03"
+        }
+      ],
+      "4": [
+        {
+          "id": 282916120,
+          "tournament_id": 11439299,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945716,
+            "seed": 1,
+            "display_name": "Vegan Meat Tube",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945722,
+            "seed": 4,
+            "display_name": "Need a Friend",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 175945722,
+          "loser_id": 175945716,
+          "md5": "f645b1cca1ed951f9b7cdcdc66408c88"
+        },
+        {
+          "id": 282916121,
+          "tournament_id": 11439299,
+          "identifier": 8,
+          "raw_identifier": "H",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945719,
+            "seed": 2,
+            "display_name": "Jesus Chroist",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945721,
+            "seed": 3,
+            "display_name": "Hard Reads are Empathy",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 175945721,
+          "loser_id": 175945719,
+          "md5": "d46dfb4ce816f1f5f8cdc75ef1c52268"
+        }
+      ],
+      "5": [
+        {
+          "id": 282916122,
+          "tournament_id": 11439299,
+          "identifier": 9,
+          "raw_identifier": "I",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945722,
+            "seed": 4,
+            "display_name": "Need a Friend",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945719,
+            "seed": 2,
+            "display_name": "Jesus Chroist",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 175945722,
+          "loser_id": 175945719,
+          "md5": "a4af2719228218c48883b547f990a932"
+        },
+        {
+          "id": 282916123,
+          "tournament_id": 11439299,
+          "identifier": 10,
+          "raw_identifier": "J",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 175945723,
+            "seed": 5,
+            "display_name": "Brownie Bear Bee Buddies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 175945716,
+            "seed": 1,
+            "display_name": "Vegan Meat Tube",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 175945723,
+          "loser_id": 175945716,
+          "md5": "49e50136e14e13b4b9593b4663df8f52"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

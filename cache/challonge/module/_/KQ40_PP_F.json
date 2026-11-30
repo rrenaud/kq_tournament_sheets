@@ -1,0 +1,553 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 14705582,
+      "state": "complete",
+      "tournament_type": "round robin",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        1252721
+      ],
+      "admin_ids": [
+        1252721,
+        3892854,
+        1252721
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14705582,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/14705582/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14705582,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/14705582/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14705582,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/14705582/rounds/new_or_edit?number=3&title=Round+3"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 373107989,
+          "tournament_id": 14705582,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-06-23T07:46:20.551+08:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496089,
+            "seed": 2,
+            "display_name": "The Squirtle Order",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2890",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496090,
+            "seed": 3,
+            "display_name": "RAGING VASSALS",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2854",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 234496090,
+          "loser_id": 234496089,
+          "md5": "f24d372ccf34d5fcddf7d3e9d4fd67de"
+        },
+        {
+          "id": 373107990,
+          "tournament_id": 14705582,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-06-23T08:06:12.322+08:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496091,
+            "seed": 4,
+            "display_name": "Sir Cumsize",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2951",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496088,
+            "seed": 1,
+            "display_name": "Not-Quite-So-Brave-As-Sir-Lancelot",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2931",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "7063b2af3e0aff85d1e3eff2c5050bad"
+        }
+      ],
+      "2": [
+        {
+          "id": 373107991,
+          "tournament_id": 14705582,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-06-23T08:23:21.875+08:00",
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496088,
+            "seed": 1,
+            "display_name": "Not-Quite-So-Brave-As-Sir-Lancelot",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2931",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496089,
+            "seed": 2,
+            "display_name": "The Squirtle Order",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2890",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 234496089,
+          "loser_id": 234496088,
+          "md5": "6c298158ca755a2a7b22bcc7360c8c18"
+        },
+        {
+          "id": 373107992,
+          "tournament_id": 14705582,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-06-23T08:44:44.624+08:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496090,
+            "seed": 3,
+            "display_name": "RAGING VASSALS",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2854",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496091,
+            "seed": 4,
+            "display_name": "Sir Cumsize",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2951",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 234496091,
+          "loser_id": 234496090,
+          "md5": "994d1acd98e0ba1560beae1ed3e55617"
+        }
+      ],
+      "3": [
+        {
+          "id": 373107993,
+          "tournament_id": 14705582,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-06-23T09:02:13.402+08:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496091,
+            "seed": 4,
+            "display_name": "Sir Cumsize",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2951",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496089,
+            "seed": 2,
+            "display_name": "The Squirtle Order",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2890",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 234496091,
+          "loser_id": 234496089,
+          "md5": "ca059703abdcb9ac0d0fa9e97ec8ae50"
+        },
+        {
+          "id": 373107994,
+          "tournament_id": 14705582,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-06-23T09:17:04.214+08:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 234496090,
+            "seed": 3,
+            "display_name": "RAGING VASSALS",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2854",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 234496088,
+            "seed": 1,
+            "display_name": "Not-Quite-So-Brave-As-Sir-Lancelot",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "2931",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 234496088,
+          "loser_id": 234496090,
+          "md5": "6832047869612a434ae2ccc0dbe045d4"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

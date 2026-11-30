@@ -1,0 +1,1081 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 12454462,
+      "state": "complete",
+      "tournament_type": "round robin",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        551799,
+        3103637,
+        551799
+      ],
+      "admin_ids": [
+        551799,
+        3892854,
+        7341737,
+        3608416,
+        6646486,
+        3924655,
+        1973087,
+        3140107,
+        3103637,
+        551799,
+        909699,
+        3817182,
+        5069541,
+        5211018,
+        5421834,
+        5637199
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 12454462,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/12454462/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 12454462,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/12454462/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 12454462,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/12454462/rounds/new_or_edit?number=3&title=Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 12454462,
+        "number": 4,
+        "title": "Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 4"
+        ],
+        "href": "/tournaments/12454462/rounds/new_or_edit?number=4&title=Round+4"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 12454462,
+        "number": 5,
+        "title": "Round 5",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 5"
+        ],
+        "href": "/tournaments/12454462/rounds/new_or_edit?number=5&title=Round+5"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 304606101,
+          "tournament_id": 12454462,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289401,
+            "seed": 6,
+            "display_name": "Honey Bunnies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "567",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289396,
+            "seed": 1,
+            "display_name": "The Wanna Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "564",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            3
+          ],
+          "winner_id": 192289396,
+          "loser_id": 192289401,
+          "md5": "233f7db8f1424848c0696b3481440574"
+        },
+        {
+          "id": 304606102,
+          "tournament_id": 12454462,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289397,
+            "seed": 2,
+            "display_name": "From Dusk Map Til Dawn",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "563",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289400,
+            "seed": 5,
+            "display_name": "Battlehive Apis",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "562",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 192289400,
+          "loser_id": 192289397,
+          "md5": "cc91eb74de6db287523ee7541221586f"
+        },
+        {
+          "id": 304606103,
+          "tournament_id": 12454462,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289398,
+            "seed": 3,
+            "display_name": "Results May Berry",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "565",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289399,
+            "seed": 4,
+            "display_name": "Pollen Count",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "566",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 192289398,
+          "loser_id": 192289399,
+          "md5": "c78a98949d5fb17bef67c129cdcf1738"
+        }
+      ],
+      "2": [
+        {
+          "id": 304606104,
+          "tournament_id": 12454462,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289400,
+            "seed": 5,
+            "display_name": "Battlehive Apis",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "562",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289398,
+            "seed": 3,
+            "display_name": "Results May Berry",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "565",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            2
+          ],
+          "winner_id": 192289400,
+          "loser_id": 192289398,
+          "md5": "dd15da99e67aa41ea28710787735aeee"
+        },
+        {
+          "id": 304606105,
+          "tournament_id": 12454462,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              4,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289399,
+            "seed": 4,
+            "display_name": "Pollen Count",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "566",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289401,
+            "seed": 6,
+            "display_name": "Honey Bunnies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "567",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            4,
+            0
+          ],
+          "winner_id": 192289399,
+          "loser_id": 192289401,
+          "md5": "ef0d9b47f6fcd2fbbd4de71e2eeea622"
+        },
+        {
+          "id": 304606106,
+          "tournament_id": 12454462,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289396,
+            "seed": 1,
+            "display_name": "The Wanna Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "564",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289397,
+            "seed": 2,
+            "display_name": "From Dusk Map Til Dawn",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "563",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 192289397,
+          "loser_id": 192289396,
+          "md5": "3db78f1f338c1bf763139684da11bcdb"
+        }
+      ],
+      "3": [
+        {
+          "id": 304606107,
+          "tournament_id": 12454462,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289399,
+            "seed": 4,
+            "display_name": "Pollen Count",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "566",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289400,
+            "seed": 5,
+            "display_name": "Battlehive Apis",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "562",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 192289400,
+          "loser_id": 192289399,
+          "md5": "a28f00d84d024144d55c94b3e5425f07"
+        },
+        {
+          "id": 304606108,
+          "tournament_id": 12454462,
+          "identifier": 8,
+          "raw_identifier": "H",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289398,
+            "seed": 3,
+            "display_name": "Results May Berry",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "565",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289396,
+            "seed": 1,
+            "display_name": "The Wanna Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "564",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 192289398,
+          "loser_id": 192289396,
+          "md5": "21a45098a981deef9f16ea64ab701b1d"
+        },
+        {
+          "id": 304606109,
+          "tournament_id": 12454462,
+          "identifier": 9,
+          "raw_identifier": "I",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289401,
+            "seed": 6,
+            "display_name": "Honey Bunnies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "567",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289397,
+            "seed": 2,
+            "display_name": "From Dusk Map Til Dawn",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "563",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 192289397,
+          "loser_id": 192289401,
+          "md5": "e40056743a2ace3f2dbfd4b3d330115e"
+        }
+      ],
+      "4": [
+        {
+          "id": 304606110,
+          "tournament_id": 12454462,
+          "identifier": 10,
+          "raw_identifier": "J",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289397,
+            "seed": 2,
+            "display_name": "From Dusk Map Til Dawn",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "563",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289398,
+            "seed": 3,
+            "display_name": "Results May Berry",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "565",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 192289398,
+          "loser_id": 192289397,
+          "md5": "4b13297fdd0a8e595fe550ddacc03ff6"
+        },
+        {
+          "id": 304606111,
+          "tournament_id": 12454462,
+          "identifier": 11,
+          "raw_identifier": "K",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289396,
+            "seed": 1,
+            "display_name": "The Wanna Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "564",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289399,
+            "seed": 4,
+            "display_name": "Pollen Count",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "566",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 192289396,
+          "loser_id": 192289399,
+          "md5": "faf1723efa45556e78b36b426f1d51de"
+        },
+        {
+          "id": 304606112,
+          "tournament_id": 12454462,
+          "identifier": 12,
+          "raw_identifier": "L",
+          "round": 4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289400,
+            "seed": 5,
+            "display_name": "Battlehive Apis",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "562",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289401,
+            "seed": 6,
+            "display_name": "Honey Bunnies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "567",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            3
+          ],
+          "winner_id": 192289401,
+          "loser_id": 192289400,
+          "md5": "dc9a26123d9baccb434fdc8e71069239"
+        }
+      ],
+      "5": [
+        {
+          "id": 304606113,
+          "tournament_id": 12454462,
+          "identifier": 13,
+          "raw_identifier": "M",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289399,
+            "seed": 4,
+            "display_name": "Pollen Count",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "566",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289397,
+            "seed": 2,
+            "display_name": "From Dusk Map Til Dawn",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "563",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            3
+          ],
+          "winner_id": 192289397,
+          "loser_id": 192289399,
+          "md5": "496483d870256914861a46bc72c22dc0"
+        },
+        {
+          "id": 304606114,
+          "tournament_id": 12454462,
+          "identifier": 14,
+          "raw_identifier": "N",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289401,
+            "seed": 6,
+            "display_name": "Honey Bunnies",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "567",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289398,
+            "seed": 3,
+            "display_name": "Results May Berry",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "565",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 192289398,
+          "loser_id": 192289401,
+          "md5": "e486f8eaf129094524559abafc3e40fe"
+        },
+        {
+          "id": 304606115,
+          "tournament_id": 12454462,
+          "identifier": 15,
+          "raw_identifier": "O",
+          "round": 5,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 192289400,
+            "seed": 5,
+            "display_name": "Battlehive Apis",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "562",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 192289396,
+            "seed": 1,
+            "display_name": "The Wanna Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "564",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            2
+          ],
+          "winner_id": 192289400,
+          "loser_id": 192289396,
+          "md5": "6ebf4b7a206e911fc9ba6b1946b444bd"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "DoubleEliminationBracketPlotter",
+    "tournament": {
+      "id": 14772287,
+      "state": "complete",
+      "tournament_type": "double elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": 3,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=3&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": 4,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=4&title=Finals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": -1,
+        "title": "Losers Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 1"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=-1&title=Losers+Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": -2,
+        "title": "Losers Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 2"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=-2&title=Losers+Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": -3,
+        "title": "Losers Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 3"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=-3&title=Losers+Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14772287,
+        "number": -4,
+        "title": "Losers Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Losers Round 4"
+        ],
+        "href": "/tournaments/14772287/rounds/new_or_edit?number=-4&title=Losers+Round+4"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 374370423,
+          "tournament_id": 14772287,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-07-04T02:06:02.992+01:00",
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393170,
+            "seed": 4,
+            "display_name": "The Heat (Mus, Marty, Nate, Marty 2)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3063",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393171,
+            "seed": 5,
+            "display_name": "Tony (Alex P, Colette, Brandon F, Henry)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3066",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 235393171,
+          "loser_id": 235393170,
+          "md5": "5cea0a2720a5db6547cf0a1da04869db"
+        },
+        {
+          "id": 374370424,
+          "tournament_id": 14772287,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-07-04T02:12:13.314+01:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393168,
+            "seed": 2,
+            "display_name": "Mickey (Wyatt, Sammi, Jacob, Sophia)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3068",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393173,
+            "seed": 7,
+            "display_name": "Vee (Bmac, Hannah, Fiona, Ivan)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3067",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 235393168,
+          "loser_id": 235393173,
+          "md5": "be3a4ab44e12a4ee84be07443665c248"
+        },
+        {
+          "id": 374370425,
+          "tournament_id": 14772287,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393169,
+            "seed": 3,
+            "display_name": "Rod (Daph, Regan, Marcy, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3065",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393172,
+            "seed": 6,
+            "display_name": "Tyler (Marnie, Kunal, Smugdha, Julian)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3062",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 235393172,
+          "loser_id": 235393169,
+          "md5": "7f6bdb43480e54a7aea4f671c9619b61"
+        }
+      ],
+      "2": [
+        {
+          "id": 374370426,
+          "tournament_id": 14772287,
+          "identifier": 5,
+          "raw_identifier": "D",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-07-04T02:36:42.656+01:00",
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393167,
+            "seed": 1,
+            "display_name": "Jeffrey (Sky, Alice, Tuna, Katoe)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3064",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393171,
+            "seed": 5,
+            "display_name": "Tony (Alex P, Colette, Brandon F, Henry)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3066",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": 1,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 235393167,
+          "loser_id": 235393171,
+          "md5": "871b1f3a205cd1126079ac346513bc49"
+        },
+        {
+          "id": 374370427,
+          "tournament_id": 14772287,
+          "identifier": 6,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393168,
+            "seed": 2,
+            "display_name": "Mickey (Wyatt, Sammi, Jacob, Sophia)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3068",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393172,
+            "seed": 6,
+            "display_name": "Tyler (Marnie, Kunal, Smugdha, Julian)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3062",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 2,
+          "player2_prereq_identifier": 3,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 235393172,
+          "loser_id": 235393168,
+          "md5": "d6faf30e5b57849bc25b3c9477440a1f"
+        }
+      ],
+      "3": [
+        {
+          "id": 374370428,
+          "tournament_id": 14772287,
+          "identifier": 10,
+          "raw_identifier": "F",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393167,
+            "seed": 1,
+            "display_name": "Jeffrey (Sky, Alice, Tuna, Katoe)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3064",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393172,
+            "seed": 6,
+            "display_name": "Tyler (Marnie, Kunal, Smugdha, Julian)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3062",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 5,
+          "player2_prereq_identifier": 6,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 235393167,
+          "loser_id": 235393172,
+          "md5": "b23a83dc2a84985dd06a9326ea194ef6"
+        }
+      ],
+      "-1": [
+        {
+          "id": 374370429,
+          "tournament_id": 14772287,
+          "identifier": 4,
+          "raw_identifier": "I",
+          "round": -1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393173,
+            "seed": 7,
+            "display_name": "Vee (Bmac, Hannah, Fiona, Ivan)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3067",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393169,
+            "seed": 3,
+            "display_name": "Rod (Daph, Regan, Marcy, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3065",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 2,
+          "player2_prereq_identifier": 3,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": true,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 235393173,
+          "loser_id": 235393169,
+          "md5": "5f7b19fc7cc6903599b29652028b26f0"
+        }
+      ],
+      "-2": [
+        {
+          "id": 374370430,
+          "tournament_id": 14772287,
+          "identifier": 8,
+          "raw_identifier": "J",
+          "round": -2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393168,
+            "seed": 2,
+            "display_name": "Mickey (Wyatt, Sammi, Jacob, Sophia)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3068",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393170,
+            "seed": 4,
+            "display_name": "The Heat (Mus, Marty, Nate, Marty 2)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3063",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 6,
+          "player2_prereq_identifier": 1,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": true,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 235393170,
+          "loser_id": 235393168,
+          "md5": "02497b8bfa13c9dc34d72af8ba2755b3"
+        },
+        {
+          "id": 374370431,
+          "tournament_id": 14772287,
+          "identifier": 7,
+          "raw_identifier": "K",
+          "round": -2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393171,
+            "seed": 5,
+            "display_name": "Tony (Alex P, Colette, Brandon F, Henry)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3066",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393173,
+            "seed": 7,
+            "display_name": "Vee (Bmac, Hannah, Fiona, Ivan)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3067",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 5,
+          "player2_prereq_identifier": 4,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 235393173,
+          "loser_id": 235393171,
+          "md5": "0b3767d18860ebe3eab0da1951151313"
+        }
+      ],
+      "-3": [
+        {
+          "id": 374370432,
+          "tournament_id": 14772287,
+          "identifier": 9,
+          "raw_identifier": "L",
+          "round": -3,
+          "state": "complete",
+          "underway_at": "2024-07-04T03:44:28.810+01:00",
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393170,
+            "seed": 4,
+            "display_name": "The Heat (Mus, Marty, Nate, Marty 2)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3063",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393173,
+            "seed": 7,
+            "display_name": "Vee (Bmac, Hannah, Fiona, Ivan)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3067",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 8,
+          "player2_prereq_identifier": 7,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 235393170,
+          "loser_id": 235393173,
+          "md5": "e96921dbb4b728527116ea788a2bac50"
+        }
+      ],
+      "-4": [
+        {
+          "id": 374370433,
+          "tournament_id": 14772287,
+          "identifier": 11,
+          "raw_identifier": "M",
+          "round": -4,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393172,
+            "seed": 6,
+            "display_name": "Tyler (Marnie, Kunal, Smugdha, Julian)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3062",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393170,
+            "seed": 4,
+            "display_name": "The Heat (Mus, Marty, Nate, Marty 2)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3063",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 10,
+          "player2_prereq_identifier": 9,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 235393170,
+          "loser_id": 235393172,
+          "md5": "f193076334d62e663bbf09531816b238"
+        }
+      ],
+      "4": [
+        {
+          "id": 374370434,
+          "tournament_id": 14772287,
+          "identifier": 12,
+          "raw_identifier": "G",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-07-04T04:08:18.376+01:00",
+          "games": [
+            [
+              2,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 235393167,
+            "seed": 1,
+            "display_name": "Jeffrey (Sky, Alice, Tuna, Katoe)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3064",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 235393170,
+            "seed": 4,
+            "display_name": "The Heat (Mus, Marty, Nate, Marty 2)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3063",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 10,
+          "player2_prereq_identifier": 11,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            0
+          ],
+          "winner_id": 235393167,
+          "loser_id": 235393170,
+          "md5": "edd0b18e544787ad3aefe69cc0f63a82"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

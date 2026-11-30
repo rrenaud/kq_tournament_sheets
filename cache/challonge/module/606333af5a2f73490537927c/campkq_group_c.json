@@ -1,0 +1,1079 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 17409045,
+      "state": "complete",
+      "tournament_type": "round robin",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        1180910,
+        1180910,
+        2394981,
+        5207056,
+        5534338,
+        1180913,
+        5626362
+      ],
+      "admin_ids": [
+        1180910,
+        3892854,
+        3892854,
+        1180910,
+        2394981,
+        5207056,
+        5534338,
+        1180913,
+        5626362,
+        1180910
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 17409045,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/17409045/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 17409045,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/17409045/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 17409045,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/17409045/rounds/new_or_edit?number=3&title=Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 17409045,
+        "number": 4,
+        "title": "Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 4"
+        ],
+        "href": "/tournaments/17409045/rounds/new_or_edit?number=4&title=Round+4"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 17409045,
+        "number": 5,
+        "title": "Round 5",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 5"
+        ],
+        "href": "/tournaments/17409045/rounds/new_or_edit?number=5&title=Round+5"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 466876003,
+          "tournament_id": 17409045,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2026-08-02T08:52:27.790+10:00",
+          "games": [
+            [
+              2,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834021,
+            "seed": 6,
+            "display_name": "Sam's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6714",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834016,
+            "seed": 1,
+            "display_name": "Brian A's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6709",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "682438491e9541bbb8e8b8ef886f5b70"
+        },
+        {
+          "id": 466876004,
+          "tournament_id": 17409045,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2026-08-02T09:15:03.857+10:00",
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834017,
+            "seed": 2,
+            "display_name": "Damish's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6710",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834020,
+            "seed": 5,
+            "display_name": "Elyse's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6713",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 300834020,
+          "loser_id": 300834017,
+          "md5": "0367af2a3e17b5d9be29658ae791e99f"
+        },
+        {
+          "id": 466876005,
+          "tournament_id": 17409045,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2026-08-02T09:20:22.594+10:00",
+          "games": [
+            [
+              1,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834018,
+            "seed": 3,
+            "display_name": "Dan's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6711",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834019,
+            "seed": 4,
+            "display_name": "David G's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6712",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 300834019,
+          "loser_id": 300834018,
+          "md5": "7387d6d4b7735b65f2baa779ec799283"
+        }
+      ],
+      "2": [
+        {
+          "id": 466876006,
+          "tournament_id": 17409045,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2026-08-02T09:52:02.865+10:00",
+          "games": [
+            [
+              4,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834020,
+            "seed": 5,
+            "display_name": "Elyse's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6713",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834018,
+            "seed": 3,
+            "display_name": "Dan's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6711",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            4,
+            0
+          ],
+          "winner_id": 300834020,
+          "loser_id": 300834018,
+          "md5": "59c96ea3f9281bbf6752819fbc63f7ce"
+        },
+        {
+          "id": 466876007,
+          "tournament_id": 17409045,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2026-08-02T09:38:57.437+10:00",
+          "games": [
+            [
+              2,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834019,
+            "seed": 4,
+            "display_name": "David G's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6712",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834021,
+            "seed": 6,
+            "display_name": "Sam's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6714",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "cc24590247c58d929154a8eb8b8b56ba"
+        },
+        {
+          "id": 466876008,
+          "tournament_id": 17409045,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2026-08-02T09:58:26.863+10:00",
+          "games": [
+            [
+              2,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834016,
+            "seed": 1,
+            "display_name": "Brian A's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6709",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834017,
+            "seed": 2,
+            "display_name": "Damish's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6710",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "ac250e601ea1c6aebe24f31430293a80"
+        }
+      ],
+      "3": [
+        {
+          "id": 466876009,
+          "tournament_id": 17409045,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2026-08-02T10:18:31.493+10:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834019,
+            "seed": 4,
+            "display_name": "David G's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6712",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834020,
+            "seed": 5,
+            "display_name": "Elyse's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6713",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 300834019,
+          "loser_id": 300834020,
+          "md5": "bc9f61191986cbff98ebd24ee7715947"
+        },
+        {
+          "id": 466876010,
+          "tournament_id": 17409045,
+          "identifier": 8,
+          "raw_identifier": "H",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2026-08-02T10:33:23.445+10:00",
+          "games": [
+            [
+              0,
+              4
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834018,
+            "seed": 3,
+            "display_name": "Dan's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6711",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834016,
+            "seed": 1,
+            "display_name": "Brian A's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6709",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            4
+          ],
+          "winner_id": 300834016,
+          "loser_id": 300834018,
+          "md5": "8889e591862841ba8b85cdedd1f5124a"
+        },
+        {
+          "id": 466876011,
+          "tournament_id": 17409045,
+          "identifier": 9,
+          "raw_identifier": "I",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2026-08-02T10:47:14.803+10:00",
+          "games": [
+            [
+              2,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834021,
+            "seed": 6,
+            "display_name": "Sam's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6714",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834017,
+            "seed": 2,
+            "display_name": "Damish's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6710",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "b745bcb1816d42eb373ce08d4dcee4e4"
+        }
+      ],
+      "4": [
+        {
+          "id": 466876012,
+          "tournament_id": 17409045,
+          "identifier": 10,
+          "raw_identifier": "J",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2026-08-02T11:09:51.469+10:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834017,
+            "seed": 2,
+            "display_name": "Damish's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6710",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834018,
+            "seed": 3,
+            "display_name": "Dan's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6711",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 300834017,
+          "loser_id": 300834018,
+          "md5": "f391f05a3eec0c6c5ff4b050a9fab4f9"
+        },
+        {
+          "id": 466876013,
+          "tournament_id": 17409045,
+          "identifier": 11,
+          "raw_identifier": "K",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2026-08-02T10:48:43.041+10:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834016,
+            "seed": 1,
+            "display_name": "Brian A's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6709",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834019,
+            "seed": 4,
+            "display_name": "David G's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6712",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 300834016,
+          "loser_id": 300834019,
+          "md5": "5d7cf32654dae36c9be8194bce9d87d5"
+        },
+        {
+          "id": 466876014,
+          "tournament_id": 17409045,
+          "identifier": 12,
+          "raw_identifier": "L",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2026-08-02T11:24:49.103+10:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834020,
+            "seed": 5,
+            "display_name": "Elyse's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6713",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834021,
+            "seed": 6,
+            "display_name": "Sam's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6714",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 300834020,
+          "loser_id": 300834021,
+          "md5": "7d2a133ff2ec000f30fa48f575ab4ecf"
+        }
+      ],
+      "5": [
+        {
+          "id": 466876015,
+          "tournament_id": 17409045,
+          "identifier": 13,
+          "raw_identifier": "M",
+          "round": 5,
+          "state": "complete",
+          "underway_at": "2026-08-02T11:51:35.635+10:00",
+          "games": [
+            [
+              2,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834019,
+            "seed": 4,
+            "display_name": "David G's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6712",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834017,
+            "seed": 2,
+            "display_name": "Damish's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6710",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            2
+          ],
+          "winner_id": null,
+          "loser_id": null,
+          "md5": "debd0d2ef74c151f8604c0efec1ddde4"
+        },
+        {
+          "id": 466876016,
+          "tournament_id": 17409045,
+          "identifier": 14,
+          "raw_identifier": "N",
+          "round": 5,
+          "state": "complete",
+          "underway_at": "2026-08-02T12:01:20.620+10:00",
+          "games": [
+            [
+              1,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834021,
+            "seed": 6,
+            "display_name": "Sam's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6714",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834018,
+            "seed": 3,
+            "display_name": "Dan's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6711",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            3
+          ],
+          "winner_id": 300834018,
+          "loser_id": 300834021,
+          "md5": "981d07b31b86cb4c44c95d0d52631dc9"
+        },
+        {
+          "id": 466876017,
+          "tournament_id": 17409045,
+          "identifier": 15,
+          "raw_identifier": "O",
+          "round": 5,
+          "state": "complete",
+          "underway_at": "2026-08-02T11:07:43.843+10:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 300834020,
+            "seed": 5,
+            "display_name": "Elyse's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6713",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 300834016,
+            "seed": 1,
+            "display_name": "Brian A's Team",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "6709",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 300834020,
+          "loser_id": 300834016,
+          "md5": "3dfe7f5a7e10334716fadfa93ba0314e"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

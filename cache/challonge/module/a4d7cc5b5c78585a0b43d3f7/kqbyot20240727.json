@@ -1,0 +1,1298 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 14882633,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14882633,
+        "number": 1,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/14882633/rounds/new_or_edit?number=1&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14882633,
+        "number": 2,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/14882633/rounds/new_or_edit?number=2&title=Finals"
+      }
+    ],
+    "third_place_match": {
+      "id": 377227962,
+      "tournament_id": 14882633,
+      "identifier": 4,
+      "raw_identifier": "3P",
+      "round": 0,
+      "state": "complete",
+      "underway_at": "2024-07-28T01:02:06.401+03:00",
+      "games": [
+        [
+          1,
+          3
+        ]
+      ],
+      "editable_by_user_ids": [],
+      "has_attachment": true,
+      "is_group_match": false,
+      "forfeited": null,
+      "station": null,
+      "queued_for_station": null,
+      "scheduled_time": null,
+      "shareable": false,
+      "has_chat": false,
+      "player1": {
+        "id": 237431747,
+        "seed": 4,
+        "display_name": "Tony's Tribe lol",
+        "portrait_url": null,
+        "participant_id": null,
+        "quick_added": false,
+        "team_members": null,
+        "active": true,
+        "misc": "3211",
+        "integration_uids": null
+      },
+      "player2": {
+        "id": 237431748,
+        "seed": 3,
+        "display_name": "tranguard",
+        "portrait_url": null,
+        "participant_id": null,
+        "quick_added": false,
+        "team_members": null,
+        "active": true,
+        "misc": "3212",
+        "integration_uids": null
+      },
+      "player1_prereq_identifier": 1,
+      "player2_prereq_identifier": 2,
+      "player1_is_prereq_match_loser": true,
+      "player2_is_prereq_match_loser": true,
+      "player1_placeholder_text": null,
+      "player2_placeholder_text": null,
+      "scores": [
+        1,
+        3
+      ],
+      "winner_id": 237431748,
+      "loser_id": 237431747
+    },
+    "consolation_matches": [
+      {
+        "id": 377227962,
+        "tournament_id": 14882633,
+        "identifier": 4,
+        "raw_identifier": "3P",
+        "round": 0,
+        "state": "complete",
+        "underway_at": "2024-07-28T01:02:06.401+03:00",
+        "games": [
+          [
+            1,
+            3
+          ]
+        ],
+        "editable_by_user_ids": [],
+        "has_attachment": true,
+        "is_group_match": false,
+        "forfeited": null,
+        "station": null,
+        "queued_for_station": null,
+        "scheduled_time": null,
+        "shareable": false,
+        "has_chat": false,
+        "player1": {
+          "id": 237431747,
+          "seed": 4,
+          "display_name": "Tony's Tribe lol",
+          "portrait_url": null,
+          "participant_id": null,
+          "quick_added": false,
+          "team_members": null,
+          "active": true,
+          "misc": "3211",
+          "integration_uids": null
+        },
+        "player2": {
+          "id": 237431748,
+          "seed": 3,
+          "display_name": "tranguard",
+          "portrait_url": null,
+          "participant_id": null,
+          "quick_added": false,
+          "team_members": null,
+          "active": true,
+          "misc": "3212",
+          "integration_uids": null
+        },
+        "player1_prereq_identifier": 1,
+        "player2_prereq_identifier": 2,
+        "player1_is_prereq_match_loser": true,
+        "player2_is_prereq_match_loser": true,
+        "player1_placeholder_text": null,
+        "player2_placeholder_text": null,
+        "scores": [
+          1,
+          3
+        ],
+        "winner_id": 237431748,
+        "loser_id": 237431747,
+        "md5": "e8f75abadee1ad065f37ae836132d3a4"
+      }
+    ],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 377227959,
+          "tournament_id": 14882633,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 237431745,
+            "seed": 1,
+            "display_name": "Jeffrey's Jubilee",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3213",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 237431747,
+            "seed": 4,
+            "display_name": "Tony's Tribe lol",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3211",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            2
+          ],
+          "winner_id": 237431745,
+          "loser_id": 237431747,
+          "md5": "380f09aa0eb9c3f0cd035df076d0e43c"
+        },
+        {
+          "id": 377227960,
+          "tournament_id": 14882633,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-07-28T00:39:05.449+03:00",
+          "games": [
+            [
+              3,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 237431746,
+            "seed": 2,
+            "display_name": "Ram's Ronin",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3193",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 237431748,
+            "seed": 3,
+            "display_name": "tranguard",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3212",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            2
+          ],
+          "winner_id": 237431746,
+          "loser_id": 237431748,
+          "md5": "71f1b887e372c10cab7129df6df6ee04"
+        }
+      ],
+      "2": [
+        {
+          "id": 377227961,
+          "tournament_id": 14882633,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-07-28T01:12:36.197+03:00",
+          "games": [
+            [
+              2,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 237431745,
+            "seed": 1,
+            "display_name": "Jeffrey's Jubilee",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3213",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 237431746,
+            "seed": 2,
+            "display_name": "Ram's Ronin",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3193",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            3
+          ],
+          "winner_id": 237431746,
+          "loser_id": 237431745,
+          "md5": "427e5424c224c7939ac3de0fcbf1d23a"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 5487720,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": true,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 4,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 2,
+            "title": "Round 2",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 2"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=2&title=Round+2"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 3,
+            "title": "Round 3",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 3"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=3&title=Round+3"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 4,
+            "title": "Round 4",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 4"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=4&title=Round+4"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 5,
+            "title": "Round 5",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 5"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=5&title=Round+5"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1768864,
+            "number": 6,
+            "title": "Round 6",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 6"
+            ],
+            "href": "/group_stages/1768864/rounds/new_or_edit?group_index=0&number=6&title=Round+6"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 377214560,
+              "tournament_id": 14882633,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2024-07-27T22:11:21.486+03:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 29536031,
+              "loser_id": 29536032,
+              "md5": "deb72f399fc084ab11b45ad5ef628682"
+            },
+            {
+              "id": 377214561,
+              "tournament_id": 14882633,
+              "identifier": 2,
+              "raw_identifier": "B",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2024-07-27T22:20:10.465+03:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536030,
+              "loser_id": 29536033,
+              "md5": "4c89d31163ef8b3b19e2d9d195d846bd"
+            }
+          ],
+          "2": [
+            {
+              "id": 377214562,
+              "tournament_id": 14882633,
+              "identifier": 3,
+              "raw_identifier": "C",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2024-07-27T22:28:40.111+03:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 29536031,
+              "loser_id": 29536030,
+              "md5": "0bb6f3bc00f5e2d305c80ba2d027ce90"
+            },
+            {
+              "id": 377214563,
+              "tournament_id": 14882633,
+              "identifier": 4,
+              "raw_identifier": "D",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2024-07-27T22:39:38.364+03:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536033,
+              "loser_id": 29536032,
+              "md5": "5fa0b35f5034e2b949b82a0a27f28af6"
+            }
+          ],
+          "3": [
+            {
+              "id": 377214564,
+              "tournament_id": 14882633,
+              "identifier": 5,
+              "raw_identifier": "E",
+              "round": 3,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536031,
+              "loser_id": 29536033,
+              "md5": "96e5fbe5f2401b92152c5ecc6e0f086c"
+            },
+            {
+              "id": 377214565,
+              "tournament_id": 14882633,
+              "identifier": 6,
+              "raw_identifier": "F",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2024-07-27T22:59:58.091+03:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536030,
+              "loser_id": 29536032,
+              "md5": "387b798d39cb301767ac364100f421b8"
+            }
+          ],
+          "4": [
+            {
+              "id": 377214566,
+              "tournament_id": 14882633,
+              "identifier": 7,
+              "raw_identifier": "G",
+              "round": 4,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536031,
+              "loser_id": 29536032,
+              "md5": "10d4748fcf27afb62666ea62cecad707"
+            },
+            {
+              "id": 377214567,
+              "tournament_id": 14882633,
+              "identifier": 8,
+              "raw_identifier": "H",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2024-07-27T23:16:52.120+03:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 29536033,
+              "loser_id": 29536030,
+              "md5": "12624bc27c24f2ab58aaefdced2505f2"
+            }
+          ],
+          "5": [
+            {
+              "id": 377214568,
+              "tournament_id": 14882633,
+              "identifier": 9,
+              "raw_identifier": "I",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2024-07-27T23:25:44.058+03:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 29536030,
+              "loser_id": 29536031,
+              "md5": "6a63bf106823f51959dc8b2051aac32c"
+            },
+            {
+              "id": 377214569,
+              "tournament_id": 14882633,
+              "identifier": 10,
+              "raw_identifier": "J",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2024-07-27T23:36:11.302+03:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 29536032,
+              "loser_id": 29536033,
+              "md5": "c02cbc023ac25f23b17d311884193c7f"
+            }
+          ],
+          "6": [
+            {
+              "id": 377214570,
+              "tournament_id": 14882633,
+              "identifier": 11,
+              "raw_identifier": "K",
+              "round": 6,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536031,
+                "seed": 2,
+                "display_name": "Ram's Ronin",
+                "portrait_url": null,
+                "participant_id": 237431746,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3193",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536033,
+                "seed": 4,
+                "display_name": "tranguard",
+                "portrait_url": null,
+                "participant_id": 237431748,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3212",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 29536033,
+              "loser_id": 29536031,
+              "md5": "5c41049fd5ddd3d1d5b141e9e1afbc2e"
+            },
+            {
+              "id": 377214571,
+              "tournament_id": 14882633,
+              "identifier": 12,
+              "raw_identifier": "L",
+              "round": 6,
+              "state": "complete",
+              "underway_at": "2024-07-27T23:56:50.043+03:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 29536030,
+                "seed": 1,
+                "display_name": "Jeffrey's Jubilee",
+                "portrait_url": null,
+                "participant_id": 237431745,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3213",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 29536032,
+                "seed": 3,
+                "display_name": "Tony's Tribe lol",
+                "portrait_url": null,
+                "participant_id": 237431747,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3211",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 29536030,
+              "loser_id": 29536032,
+              "md5": "9d3ffac625d1afb98dcd184363dacd67"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Game/Set wins (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Wins\n</span>\n</th>\n<th class='text-center'>\n<span class='tip stat-tip' data-title='Game/Set ties (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Ties\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nJeffrey's Jubilee\n</td>\n<td class='text-center -no-wrap'>\n4 - 2 - 0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n12\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"377214561\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214562\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214565\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214567\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214568\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214571\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nRam's Ronin\n</td>\n<td class='text-center -no-wrap'>\n4 - 2 - 0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n12\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"377214560\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214562\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214564\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214566\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214568\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214570\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>3</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\ntranguard\n</td>\n<td class='text-center -no-wrap'>\n3 - 3 - 0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n7\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"377214561\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214563\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214564\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214567\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214569\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214570\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>4</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nTony's Tribe lol\n</td>\n<td class='text-center -no-wrap'>\n1 - 5 - 0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"377214560\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214563\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214565\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214566\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"377214569\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"377214571\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

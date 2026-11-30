@@ -1,0 +1,1788 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SchedulePlotter",
+    "tournament": {
+      "id": 14946846,
+      "state": "awaiting_review",
+      "tournament_type": "swiss",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        5678664
+      ],
+      "admin_ids": [
+        5678664,
+        3892854
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14946846,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/14946846/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14946846,
+        "number": 2,
+        "title": "Round 2",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 2"
+        ],
+        "href": "/tournaments/14946846/rounds/new_or_edit?number=2&title=Round+2"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14946846,
+        "number": 3,
+        "title": "Round 3",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 3"
+        ],
+        "href": "/tournaments/14946846/rounds/new_or_edit?number=3&title=Round+3"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 14946846,
+        "number": 4,
+        "title": "Round 4",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 4"
+        ],
+        "href": "/tournaments/14946846/rounds/new_or_edit?number=4&title=Round+4"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 378895792,
+          "tournament_id": 14946846,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:03:43.804+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615217,
+            "seed": 1,
+            "display_name": "Bald and the Braids",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3297",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615223,
+            "seed": 7,
+            "display_name": "Damn.",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3296",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615217,
+          "loser_id": 238615223,
+          "md5": "d459f9f17fb3e42abac5aea70bf79e6a"
+        },
+        {
+          "id": 378895793,
+          "tournament_id": 14946846,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:04:16.368+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615218,
+            "seed": 2,
+            "display_name": "The Poison Apple",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3302",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615224,
+            "seed": 8,
+            "display_name": "Gold Skills on Blue Cab on Deck Blue Abs on Gold Cab",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3305",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615218,
+          "loser_id": 238615224,
+          "md5": "e5cba7a4e36f3de5f53828958f8299a2"
+        },
+        {
+          "id": 378895794,
+          "tournament_id": 14946846,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:16:41.743+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615219,
+            "seed": 3,
+            "display_name": "BeesKneeLand? :)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3300",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615225,
+            "seed": 9,
+            "display_name": "Bee-auty and the Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3306",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615219,
+          "loser_id": 238615225,
+          "md5": "23203b7fe27c69de043f94b16c9fe518"
+        },
+        {
+          "id": 378895795,
+          "tournament_id": 14946846,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:05:09.628+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615220,
+            "seed": 4,
+            "display_name": "Skibidisney Ohio Gyatt Sigma Rizz",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3304",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615226,
+            "seed": 10,
+            "display_name": "Nightmare Before Stinchmas",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3301",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615220,
+          "loser_id": 238615226,
+          "md5": "d842a16f5ebbc6b45276bf8ae0439145"
+        },
+        {
+          "id": 378895796,
+          "tournament_id": 14946846,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:17:35.114+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615221,
+            "seed": 5,
+            "display_name": "Kult of Keithulu",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3299",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615227,
+            "seed": 11,
+            "display_name": "Our lawyers made us change the name of this team so wouldn't get sued",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3307",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615221,
+          "loser_id": 238615227,
+          "md5": "c2dd300da359d8b3ef6e74c9f1796d93"
+        },
+        {
+          "id": 378895797,
+          "tournament_id": 14946846,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:25:03.974+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615222,
+            "seed": 6,
+            "display_name": "Little bs; Big Ds",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3298",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615228,
+            "seed": 12,
+            "display_name": "Are we on cab one or cab two? Cab One? Got it. Cab One",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3303",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 238615228,
+          "loser_id": 238615222,
+          "md5": "1bfbb7d65d3cebd8d1ddb053c0be7393"
+        }
+      ],
+      "2": [
+        {
+          "id": 378900330,
+          "tournament_id": 14946846,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:39:51.231+03:00",
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615217,
+            "seed": 1,
+            "display_name": "Bald and the Braids",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3297",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615220,
+            "seed": 4,
+            "display_name": "Skibidisney Ohio Gyatt Sigma Rizz",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3304",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 238615220,
+          "loser_id": 238615217,
+          "md5": "b4116c76a405ae46cc50a3e2e3ca015c"
+        },
+        {
+          "id": 378900331,
+          "tournament_id": 14946846,
+          "identifier": 8,
+          "raw_identifier": "H",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:40:22.084+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615218,
+            "seed": 2,
+            "display_name": "The Poison Apple",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3302",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615221,
+            "seed": 5,
+            "display_name": "Kult of Keithulu",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3299",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 238615221,
+          "loser_id": 238615218,
+          "md5": "b57921ea41ee6a8eb3aa6c6ace1d84f9"
+        },
+        {
+          "id": 378900332,
+          "tournament_id": 14946846,
+          "identifier": 9,
+          "raw_identifier": "I",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:54:04.291+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615219,
+            "seed": 3,
+            "display_name": "BeesKneeLand? :)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3300",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615228,
+            "seed": 12,
+            "display_name": "Are we on cab one or cab two? Cab One? Got it. Cab One",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3303",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615219,
+          "loser_id": 238615228,
+          "md5": "105220c351c7323a32d936aca6a93496"
+        },
+        {
+          "id": 378900333,
+          "tournament_id": 14946846,
+          "identifier": 10,
+          "raw_identifier": "J",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:54:33.188+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615222,
+            "seed": 6,
+            "display_name": "Little bs; Big Ds",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3298",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615225,
+            "seed": 9,
+            "display_name": "Bee-auty and the Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3306",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615222,
+          "loser_id": 238615225,
+          "md5": "e9c49c76e8a388e1326192e2ed533311"
+        },
+        {
+          "id": 378900334,
+          "tournament_id": 14946846,
+          "identifier": 11,
+          "raw_identifier": "K",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:39:24.820+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615223,
+            "seed": 7,
+            "display_name": "Damn.",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3296",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615226,
+            "seed": 10,
+            "display_name": "Nightmare Before Stinchmas",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3301",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615223,
+          "loser_id": 238615226,
+          "md5": "cfecb59dd0bb9f371c4f3bfd9ee7ac87"
+        },
+        {
+          "id": 378900335,
+          "tournament_id": 14946846,
+          "identifier": 12,
+          "raw_identifier": "L",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-08-10T21:56:35.843+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615224,
+            "seed": 8,
+            "display_name": "Gold Skills on Blue Cab on Deck Blue Abs on Gold Cab",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3305",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615227,
+            "seed": 11,
+            "display_name": "Our lawyers made us change the name of this team so wouldn't get sued",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3307",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615224,
+          "loser_id": 238615227,
+          "md5": "a985b44d0c717cd381a06e59c62e8b78"
+        }
+      ],
+      "3": [
+        {
+          "id": 378903626,
+          "tournament_id": 14946846,
+          "identifier": 13,
+          "raw_identifier": "M",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:08:44.600+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615219,
+            "seed": 3,
+            "display_name": "BeesKneeLand? :)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3300",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615220,
+            "seed": 4,
+            "display_name": "Skibidisney Ohio Gyatt Sigma Rizz",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3304",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615219,
+          "loser_id": 238615220,
+          "md5": "7656d14e65b03d85552f5784b96dcd50"
+        },
+        {
+          "id": 378903627,
+          "tournament_id": 14946846,
+          "identifier": 14,
+          "raw_identifier": "N",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:09:13.810+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615221,
+            "seed": 5,
+            "display_name": "Kult of Keithulu",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3299",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615217,
+            "seed": 1,
+            "display_name": "Bald and the Braids",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3297",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 238615217,
+          "loser_id": 238615221,
+          "md5": "97dfea916b7dab779b0c37872d50a895"
+        },
+        {
+          "id": 378903628,
+          "tournament_id": 14946846,
+          "identifier": 15,
+          "raw_identifier": "O",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:09:48.616+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615218,
+            "seed": 2,
+            "display_name": "The Poison Apple",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3302",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615225,
+            "seed": 9,
+            "display_name": "Bee-auty and the Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3306",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615218,
+          "loser_id": 238615225,
+          "md5": "944d0ea71bf3423644d111e978ca5ef3"
+        },
+        {
+          "id": 378903629,
+          "tournament_id": 14946846,
+          "identifier": 16,
+          "raw_identifier": "P",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:17:48.122+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615228,
+            "seed": 12,
+            "display_name": "Are we on cab one or cab two? Cab One? Got it. Cab One",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3303",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615223,
+            "seed": 7,
+            "display_name": "Damn.",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3296",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615228,
+          "loser_id": 238615223,
+          "md5": "f20e3ab20032f6971271052de9dad595"
+        },
+        {
+          "id": 378903630,
+          "tournament_id": 14946846,
+          "identifier": 17,
+          "raw_identifier": "Q",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:22:54.895+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615222,
+            "seed": 6,
+            "display_name": "Little bs; Big Ds",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3298",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615224,
+            "seed": 8,
+            "display_name": "Gold Skills on Blue Cab on Deck Blue Abs on Gold Cab",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3305",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615222,
+          "loser_id": 238615224,
+          "md5": "bfcf01a1d795405dfc2617a273db9e33"
+        },
+        {
+          "id": 378903631,
+          "tournament_id": 14946846,
+          "identifier": 18,
+          "raw_identifier": "R",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:24:53.581+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615226,
+            "seed": 10,
+            "display_name": "Nightmare Before Stinchmas",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3301",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615227,
+            "seed": 11,
+            "display_name": "Our lawyers made us change the name of this team so wouldn't get sued",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3307",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615226,
+          "loser_id": 238615227,
+          "md5": "8fdd1882f683d6d7a802fc1a8ebacef0"
+        }
+      ],
+      "4": [
+        {
+          "id": 378906933,
+          "tournament_id": 14946846,
+          "identifier": 19,
+          "raw_identifier": "S",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:39:45.582+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615227,
+            "seed": 11,
+            "display_name": "Our lawyers made us change the name of this team so wouldn't get sued",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3307",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615225,
+            "seed": 9,
+            "display_name": "Bee-auty and the Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3306",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615227,
+          "loser_id": 238615225,
+          "md5": "518baf2e02cd3c586cf6e765dbe96cc3"
+        },
+        {
+          "id": 378906934,
+          "tournament_id": 14946846,
+          "identifier": 20,
+          "raw_identifier": "T",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:40:32.199+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615226,
+            "seed": 10,
+            "display_name": "Nightmare Before Stinchmas",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3301",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615224,
+            "seed": 8,
+            "display_name": "Gold Skills on Blue Cab on Deck Blue Abs on Gold Cab",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3305",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 238615224,
+          "loser_id": 238615226,
+          "md5": "0cd0239fb44ab36184bb4defa9db4f2a"
+        },
+        {
+          "id": 378906936,
+          "tournament_id": 14946846,
+          "identifier": 21,
+          "raw_identifier": "U",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:40:35.418+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615219,
+            "seed": 3,
+            "display_name": "BeesKneeLand? :)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3300",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615217,
+            "seed": 1,
+            "display_name": "Bald and the Braids",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3297",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615219,
+          "loser_id": 238615217,
+          "md5": "218e74394be9d39937a1c7a9736065ac"
+        },
+        {
+          "id": 378906937,
+          "tournament_id": 14946846,
+          "identifier": 22,
+          "raw_identifier": "V",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:51:07.225+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615223,
+            "seed": 7,
+            "display_name": "Damn.",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3296",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615222,
+            "seed": 6,
+            "display_name": "Little bs; Big Ds",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3298",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 238615223,
+          "loser_id": 238615222,
+          "md5": "986d3a560d9e478c5b3e9191e402d52f"
+        },
+        {
+          "id": 378906938,
+          "tournament_id": 14946846,
+          "identifier": 23,
+          "raw_identifier": "W",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T22:51:12.843+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615220,
+            "seed": 4,
+            "display_name": "Skibidisney Ohio Gyatt Sigma Rizz",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3304",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615218,
+            "seed": 2,
+            "display_name": "The Poison Apple",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3302",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615220,
+          "loser_id": 238615218,
+          "md5": "3a9f80b8c06b6dc399d08b3b595d8275"
+        },
+        {
+          "id": 378906939,
+          "tournament_id": 14946846,
+          "identifier": 24,
+          "raw_identifier": "X",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-08-10T23:07:41.689+03:00",
+          "games": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 238615221,
+            "seed": 5,
+            "display_name": "Kult of Keithulu",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3299",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 238615228,
+            "seed": 12,
+            "display_name": "Are we on cab one or cab two? Cab One? Got it. Cab One",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3303",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 238615221,
+          "loser_id": 238615228,
+          "md5": "0a78e1c878a1b631e2df4f3f28f16756"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

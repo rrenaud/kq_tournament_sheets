@@ -1,0 +1,284 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 11123218,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        551799,
+        3103637,
+        551799
+      ],
+      "admin_ids": [
+        551799,
+        3892854,
+        7341737,
+        3608416,
+        6646486,
+        3924655,
+        1973087,
+        3140107,
+        3103637,
+        551799,
+        909699,
+        3817182,
+        5069541,
+        5211018,
+        5421834,
+        5637199
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 11123218,
+        "number": 1,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/11123218/rounds/new_or_edit?number=1&title=Finals"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 275080182,
+          "tournament_id": 11123218,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 170704151,
+            "seed": 1,
+            "display_name": "Test Gold",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 170704150,
+            "seed": 2,
+            "display_name": "Test Blue",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 170704150,
+          "loser_id": 170704151,
+          "md5": "537c25edaec83dea7e2d0d1504b7c1a0"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 3723083,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": false,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 2,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1281361,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1281361/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 275076360,
+              "tournament_id": 11123218,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 19845861,
+                "seed": 2,
+                "display_name": "Test Gold",
+                "portrait_url": null,
+                "participant_id": 170704151,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": null,
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 19845860,
+                "seed": 1,
+                "display_name": "Test Blue",
+                "portrait_url": null,
+                "participant_id": 170704150,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": null,
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 19845861,
+              "loser_id": 19845860,
+              "md5": "7be517cd176f55709b5ffa82640e764d"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Game/Set wins (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Wins\n</span>\n</th>\n<th class='text-center'>\n<span class='tip stat-tip' data-title='Game/Set ties (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Ties\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nTest Gold\n</td>\n<td class='text-center -no-wrap'>\n1 - 0 - 0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"275076360\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nTest Blue\n</td>\n<td class='text-center -no-wrap'>\n0 - 1 - 0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"275076360\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

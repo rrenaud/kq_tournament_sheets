@@ -1,0 +1,1342 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 16339750,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 16339750,
+        "number": 1,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/16339750/rounds/new_or_edit?number=1&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 16339750,
+        "number": 2,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/16339750/rounds/new_or_edit?number=2&title=Finals"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 415078922,
+          "tournament_id": 16339750,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2025-06-08T05:41:38.754+08:00",
+          "games": [
+            [
+              3,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 264439057,
+            "seed": 1,
+            "display_name": "da bean brigade",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4849",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 264439053,
+            "seed": 4,
+            "display_name": "Due North Dolls",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4848",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            2
+          ],
+          "winner_id": 264439057,
+          "loser_id": 264439053,
+          "md5": "84e2699a0768aac4fc720aec9f8cf07d"
+        },
+        {
+          "id": 415078923,
+          "tournament_id": 16339750,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2025-06-08T06:04:34.633+08:00",
+          "games": [
+            [
+              3,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 264439054,
+            "seed": 2,
+            "display_name": "Guinness Challenge",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4850",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 264439055,
+            "seed": 3,
+            "display_name": "Real Human Bean",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4852",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 264439054,
+          "loser_id": 264439055,
+          "md5": "44a502dcfcbdb05f5348bb9aa28dece6"
+        }
+      ],
+      "2": [
+        {
+          "id": 415078924,
+          "tournament_id": 16339750,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2025-06-08T06:20:14.812+08:00",
+          "games": [
+            [
+              0,
+              3
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 264439057,
+            "seed": 1,
+            "display_name": "da bean brigade",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4849",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 264439054,
+            "seed": 2,
+            "display_name": "Guinness Challenge",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4850",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            3
+          ],
+          "winner_id": 264439054,
+          "loser_id": 264439057,
+          "md5": "8b11529955593aa20ab11d494c36eae8"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 6749798,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": true,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 4,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1993351,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1993351/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1993351,
+            "number": 2,
+            "title": "Round 2",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 2"
+            ],
+            "href": "/group_stages/1993351/rounds/new_or_edit?group_index=0&number=2&title=Round+2"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1993351,
+            "number": 3,
+            "title": "Round 3",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 3"
+            ],
+            "href": "/group_stages/1993351/rounds/new_or_edit?group_index=0&number=3&title=Round+3"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1993351,
+            "number": 4,
+            "title": "Round 4",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 4"
+            ],
+            "href": "/group_stages/1993351/rounds/new_or_edit?group_index=0&number=4&title=Round+4"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1993351,
+            "number": 5,
+            "title": "Round 5",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 5"
+            ],
+            "href": "/group_stages/1993351/rounds/new_or_edit?group_index=0&number=5&title=Round+5"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 415058773,
+              "tournament_id": 16339750,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-06-08T03:27:04.458+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253490,
+                "seed": 6,
+                "display_name": "da bean brigade",
+                "portrait_url": null,
+                "participant_id": 264439057,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4849",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253485,
+                "seed": 1,
+                "display_name": "Daddy's Little Meatball",
+                "portrait_url": null,
+                "participant_id": 264439052,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4851",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 36253490,
+              "loser_id": 36253485,
+              "md5": "8e7231ea61c36fb00411d8e63413cdf9"
+            },
+            {
+              "id": 415058774,
+              "tournament_id": 16339750,
+              "identifier": 2,
+              "raw_identifier": "B",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-06-08T03:00:44.787+08:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253486,
+                "seed": 2,
+                "display_name": "Due North Dolls",
+                "portrait_url": null,
+                "participant_id": 264439053,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4848",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253489,
+                "seed": 5,
+                "display_name": "Stinching Makes Me Feel Good",
+                "portrait_url": null,
+                "participant_id": 264439056,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4853",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 36253486,
+              "loser_id": 36253489,
+              "md5": "bb99ed98cf37bc3062678ce962e2c9b5"
+            },
+            {
+              "id": 415058775,
+              "tournament_id": 16339750,
+              "identifier": 3,
+              "raw_identifier": "C",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-06-08T03:12:44.043+08:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253487,
+                "seed": 3,
+                "display_name": "Guinness Challenge",
+                "portrait_url": null,
+                "participant_id": 264439054,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4850",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253488,
+                "seed": 4,
+                "display_name": "Real Human Bean",
+                "portrait_url": null,
+                "participant_id": 264439055,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4852",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 36253487,
+              "loser_id": 36253488,
+              "md5": "902e90ab3b2d86fdfdbb830b52c6a89f"
+            }
+          ],
+          "2": [
+            {
+              "id": 415058776,
+              "tournament_id": 16339750,
+              "identifier": 4,
+              "raw_identifier": "D",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-06-08T03:38:04.831+08:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253489,
+                "seed": 5,
+                "display_name": "Stinching Makes Me Feel Good",
+                "portrait_url": null,
+                "participant_id": 264439056,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4853",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253487,
+                "seed": 3,
+                "display_name": "Guinness Challenge",
+                "portrait_url": null,
+                "participant_id": 264439054,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4850",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 36253487,
+              "loser_id": 36253489,
+              "md5": "114082cde856f381a053fb2a1c3c630f"
+            },
+            {
+              "id": 415058777,
+              "tournament_id": 16339750,
+              "identifier": 5,
+              "raw_identifier": "E",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-06-08T03:48:08.745+08:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253488,
+                "seed": 4,
+                "display_name": "Real Human Bean",
+                "portrait_url": null,
+                "participant_id": 264439055,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4852",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253490,
+                "seed": 6,
+                "display_name": "da bean brigade",
+                "portrait_url": null,
+                "participant_id": 264439057,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4849",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 36253490,
+              "loser_id": 36253488,
+              "md5": "48bfac0054fb1ce29a7ed105ee801aab"
+            },
+            {
+              "id": 415058778,
+              "tournament_id": 16339750,
+              "identifier": 6,
+              "raw_identifier": "F",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:01:19.626+08:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253485,
+                "seed": 1,
+                "display_name": "Daddy's Little Meatball",
+                "portrait_url": null,
+                "participant_id": 264439052,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4851",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253486,
+                "seed": 2,
+                "display_name": "Due North Dolls",
+                "portrait_url": null,
+                "participant_id": 264439053,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4848",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 36253486,
+              "loser_id": 36253485,
+              "md5": "86cbcaedda34a032cd5c97484b2bc10d"
+            }
+          ],
+          "3": [
+            {
+              "id": 415058779,
+              "tournament_id": 16339750,
+              "identifier": 7,
+              "raw_identifier": "G",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:11:16.083+08:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253488,
+                "seed": 4,
+                "display_name": "Real Human Bean",
+                "portrait_url": null,
+                "participant_id": 264439055,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4852",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253489,
+                "seed": 5,
+                "display_name": "Stinching Makes Me Feel Good",
+                "portrait_url": null,
+                "participant_id": 264439056,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4853",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 36253488,
+              "loser_id": 36253489,
+              "md5": "9eb9d055700f6c5105a43c5817ccc3af"
+            },
+            {
+              "id": 415058780,
+              "tournament_id": 16339750,
+              "identifier": 8,
+              "raw_identifier": "H",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:22:09.057+08:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253487,
+                "seed": 3,
+                "display_name": "Guinness Challenge",
+                "portrait_url": null,
+                "participant_id": 264439054,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4850",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253485,
+                "seed": 1,
+                "display_name": "Daddy's Little Meatball",
+                "portrait_url": null,
+                "participant_id": 264439052,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4851",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 36253487,
+              "loser_id": 36253485,
+              "md5": "f387809a971148e15a5aaab6727e0c40"
+            },
+            {
+              "id": 415058781,
+              "tournament_id": 16339750,
+              "identifier": 9,
+              "raw_identifier": "I",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:30:34.496+08:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253490,
+                "seed": 6,
+                "display_name": "da bean brigade",
+                "portrait_url": null,
+                "participant_id": 264439057,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4849",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253486,
+                "seed": 2,
+                "display_name": "Due North Dolls",
+                "portrait_url": null,
+                "participant_id": 264439053,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4848",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 36253490,
+              "loser_id": 36253486,
+              "md5": "50721889bd6f1f2e5ad7aa1ce8561fb2"
+            }
+          ],
+          "4": [
+            {
+              "id": 415058782,
+              "tournament_id": 16339750,
+              "identifier": 10,
+              "raw_identifier": "J",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:41:54.206+08:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253486,
+                "seed": 2,
+                "display_name": "Due North Dolls",
+                "portrait_url": null,
+                "participant_id": 264439053,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4848",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253487,
+                "seed": 3,
+                "display_name": "Guinness Challenge",
+                "portrait_url": null,
+                "participant_id": 264439054,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4850",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 36253487,
+              "loser_id": 36253486,
+              "md5": "6f415a80c71db8e357c90454c4c15933"
+            },
+            {
+              "id": 415058783,
+              "tournament_id": 16339750,
+              "identifier": 11,
+              "raw_identifier": "K",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-06-08T04:52:27.616+08:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253485,
+                "seed": 1,
+                "display_name": "Daddy's Little Meatball",
+                "portrait_url": null,
+                "participant_id": 264439052,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4851",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253488,
+                "seed": 4,
+                "display_name": "Real Human Bean",
+                "portrait_url": null,
+                "participant_id": 264439055,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4852",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 36253488,
+              "loser_id": 36253485,
+              "md5": "c08d88536722bb86bb729fa48c6af4ac"
+            },
+            {
+              "id": 415058784,
+              "tournament_id": 16339750,
+              "identifier": 12,
+              "raw_identifier": "L",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-06-08T05:02:13.696+08:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253489,
+                "seed": 5,
+                "display_name": "Stinching Makes Me Feel Good",
+                "portrait_url": null,
+                "participant_id": 264439056,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4853",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253490,
+                "seed": 6,
+                "display_name": "da bean brigade",
+                "portrait_url": null,
+                "participant_id": 264439057,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4849",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 36253490,
+              "loser_id": 36253489,
+              "md5": "610cfa9786c877f44279efdeb84eadc6"
+            }
+          ],
+          "5": [
+            {
+              "id": 415058785,
+              "tournament_id": 16339750,
+              "identifier": 13,
+              "raw_identifier": "M",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-06-08T05:09:47.451+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253488,
+                "seed": 4,
+                "display_name": "Real Human Bean",
+                "portrait_url": null,
+                "participant_id": 264439055,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4852",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253486,
+                "seed": 2,
+                "display_name": "Due North Dolls",
+                "portrait_url": null,
+                "participant_id": 264439053,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4848",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 36253488,
+              "loser_id": 36253486,
+              "md5": "1b9a3d99d36e10aa51d04274768eecee"
+            },
+            {
+              "id": 415058786,
+              "tournament_id": 16339750,
+              "identifier": 14,
+              "raw_identifier": "N",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-06-08T05:20:02.502+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253490,
+                "seed": 6,
+                "display_name": "da bean brigade",
+                "portrait_url": null,
+                "participant_id": 264439057,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4849",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253487,
+                "seed": 3,
+                "display_name": "Guinness Challenge",
+                "portrait_url": null,
+                "participant_id": 264439054,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4850",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 36253490,
+              "loser_id": 36253487,
+              "md5": "4a2c03a2a9232aefd5d02fc5916bba45"
+            },
+            {
+              "id": 415058787,
+              "tournament_id": 16339750,
+              "identifier": 15,
+              "raw_identifier": "O",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-06-08T05:30:34.855+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 36253489,
+                "seed": 5,
+                "display_name": "Stinching Makes Me Feel Good",
+                "portrait_url": null,
+                "participant_id": 264439056,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4853",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 36253485,
+                "seed": 1,
+                "display_name": "Daddy's Little Meatball",
+                "portrait_url": null,
+                "participant_id": 264439052,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4851",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 36253489,
+              "loser_id": 36253485,
+              "md5": "52838cc218303b902876c629d39db5b2"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Game/Set wins (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Wins\n</span>\n</th>\n<th class='text-center'>\n<span class='tip stat-tip' data-title='Game/Set ties (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Ties\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nda bean brigade\n</td>\n<td class='text-center -no-wrap'>\n5 - 0 - 0\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n13\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058773\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058777\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058781\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058784\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058786\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nGuinness Challenge\n</td>\n<td class='text-center -no-wrap'>\n4 - 1 - 0\n</td>\n<td class='text-center'>\n4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n12\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058775\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058776\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058780\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058782\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058786\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>3</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nReal Human Bean\n</td>\n<td class='text-center -no-wrap'>\n3 - 2 - 0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n8\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058775\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058777\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058779\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058783\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058785\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>4</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nDue North Dolls\n</td>\n<td class='text-center -no-wrap'>\n2 - 3 - 0\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n8\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058774\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058778\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"415058781\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058782\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058785\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>5</td>\n<td class='participant text-center'>\nStinching Makes Me Feel Good\n</td>\n<td class='text-center -no-wrap'>\n1 - 4 - 0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058774\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058776\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058779\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058784\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058787\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>6</td>\n<td class='participant text-center'>\nDaddy's Little Meatball\n</td>\n<td class='text-center -no-wrap'>\n0 - 5 - 0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"415058773\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058778\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058780\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058783\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"415058787\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

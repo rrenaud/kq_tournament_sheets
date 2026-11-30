@@ -1,0 +1,949 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "DoubleEliminationBracketPlotter",
+    "tournament": {
+      "id": 15194148,
+      "state": "complete",
+      "tournament_type": "double elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 385132332,
+          "tournament_id": 15194148,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-10-03T07:58:38.220+07:00",
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130319,
+            "seed": 1,
+            "display_name": "Jeffrey (Daph, Marnie, Robin, Steele)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3554",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130326,
+            "seed": 8,
+            "display_name": "Tyler (Marian, Tuna, Fiona, Ginger)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3551",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 243130326,
+          "loser_id": 243130319,
+          "md5": "6ec51e2e12b88ae77328a82a29fcfb26"
+        },
+        {
+          "id": 385132333,
+          "tournament_id": 15194148,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:09:18.834+07:00",
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130322,
+            "seed": 4,
+            "display_name": "Ram (Alex P, Kunal, Eli, Cassie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3553",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130323,
+            "seed": 5,
+            "display_name": "Richard (Regan, Brandon, Marty2, Vera)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3557",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 243130323,
+          "loser_id": 243130322,
+          "md5": "71efdfd2dcd981259cf9ca7942194277"
+        },
+        {
+          "id": 385132334,
+          "tournament_id": 15194148,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:20:33.399+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130320,
+            "seed": 2,
+            "display_name": "Kevin (Sammi, Brad, Dan, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3556",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130325,
+            "seed": 7,
+            "display_name": "The Heat (BK, Mugdha, Henry, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3550",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 243130320,
+          "loser_id": 243130325,
+          "md5": "9bafc3248a9066066146f0bad18bdebe"
+        },
+        {
+          "id": 385132335,
+          "tournament_id": 15194148,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:34:40.071+07:00",
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130324,
+            "seed": 6,
+            "display_name": "Sky (Wyatt, Kenny, Ryan, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3555",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 243130324,
+          "loser_id": 243130321,
+          "md5": "a8ec85ddd8c01c54413f2cde4e55bf56"
+        }
+      ],
+      "2": [
+        {
+          "id": 385132336,
+          "tournament_id": 15194148,
+          "identifier": 7,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:58:37.317+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130326,
+            "seed": 8,
+            "display_name": "Tyler (Marian, Tuna, Fiona, Ginger)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3551",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130323,
+            "seed": 5,
+            "display_name": "Richard (Regan, Brandon, Marty2, Vera)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3557",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 243130326,
+          "loser_id": 243130323,
+          "md5": "5235451ff67222398a4eeb316faedb63"
+        },
+        {
+          "id": 385132337,
+          "tournament_id": 15194148,
+          "identifier": 8,
+          "raw_identifier": "F",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-10-03T09:08:00.857+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130320,
+            "seed": 2,
+            "display_name": "Kevin (Sammi, Brad, Dan, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3556",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130324,
+            "seed": 6,
+            "display_name": "Sky (Wyatt, Kenny, Ryan, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3555",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 3,
+          "player2_prereq_identifier": 4,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 243130320,
+          "loser_id": 243130324,
+          "md5": "03bfe569dae9f4af5f7526544c744eac"
+        }
+      ],
+      "3": [
+        {
+          "id": 385132338,
+          "tournament_id": 15194148,
+          "identifier": 12,
+          "raw_identifier": "G",
+          "round": 3,
+          "state": "complete",
+          "underway_at": "2024-10-03T09:42:42.200+07:00",
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130326,
+            "seed": 8,
+            "display_name": "Tyler (Marian, Tuna, Fiona, Ginger)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3551",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130320,
+            "seed": 2,
+            "display_name": "Kevin (Sammi, Brad, Dan, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3556",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 7,
+          "player2_prereq_identifier": 8,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 243130320,
+          "loser_id": 243130326,
+          "md5": "1621b2071e900c6ee85f9ffd340df534"
+        }
+      ],
+      "-1": [
+        {
+          "id": 385132339,
+          "tournament_id": 15194148,
+          "identifier": 5,
+          "raw_identifier": "J",
+          "round": -1,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:40:56.893+07:00",
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130319,
+            "seed": 1,
+            "display_name": "Jeffrey (Daph, Marnie, Robin, Steele)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3554",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130322,
+            "seed": 4,
+            "display_name": "Ram (Alex P, Kunal, Eli, Cassie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3553",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": true,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 243130322,
+          "loser_id": 243130319,
+          "md5": "e12f3160b1e6c0e9950be3ee8b4adb55"
+        },
+        {
+          "id": 385132340,
+          "tournament_id": 15194148,
+          "identifier": 6,
+          "raw_identifier": "K",
+          "round": -1,
+          "state": "complete",
+          "underway_at": "2024-10-03T08:51:16.135+07:00",
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130325,
+            "seed": 7,
+            "display_name": "The Heat (BK, Mugdha, Henry, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3550",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 3,
+          "player2_prereq_identifier": 4,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": true,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 243130321,
+          "loser_id": 243130325,
+          "md5": "d44e5eef10f19e626e94e8803489abcc"
+        }
+      ],
+      "-2": [
+        {
+          "id": 385132341,
+          "tournament_id": 15194148,
+          "identifier": 10,
+          "raw_identifier": "L",
+          "round": -2,
+          "state": "complete",
+          "underway_at": "2024-10-03T09:32:40.347+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130324,
+            "seed": 6,
+            "display_name": "Sky (Wyatt, Kenny, Ryan, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3555",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130322,
+            "seed": 4,
+            "display_name": "Ram (Alex P, Kunal, Eli, Cassie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3553",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 8,
+          "player2_prereq_identifier": 5,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 243130324,
+          "loser_id": 243130322,
+          "md5": "6d28905c8f80202a491d0b70989a798d"
+        },
+        {
+          "id": 385132342,
+          "tournament_id": 15194148,
+          "identifier": 9,
+          "raw_identifier": "M",
+          "round": -2,
+          "state": "complete",
+          "underway_at": "2024-10-03T09:22:34.980+07:00",
+          "games": [
+            [
+              1,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130323,
+            "seed": 5,
+            "display_name": "Richard (Regan, Brandon, Marty2, Vera)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3557",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 7,
+          "player2_prereq_identifier": 6,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            2
+          ],
+          "winner_id": 243130321,
+          "loser_id": 243130323,
+          "md5": "5a006154b492f19a67572a63251e2811"
+        }
+      ],
+      "-3": [
+        {
+          "id": 385132343,
+          "tournament_id": 15194148,
+          "identifier": 11,
+          "raw_identifier": "N",
+          "round": -3,
+          "state": "complete",
+          "underway_at": "2024-10-03T09:52:05.387+07:00",
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130324,
+            "seed": 6,
+            "display_name": "Sky (Wyatt, Kenny, Ryan, Alex)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3555",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 10,
+          "player2_prereq_identifier": 9,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 243130321,
+          "loser_id": 243130324,
+          "md5": "bd9858130dfe60a0bd5214287a5ef4ea"
+        }
+      ],
+      "-4": [
+        {
+          "id": 385132344,
+          "tournament_id": 15194148,
+          "identifier": 13,
+          "raw_identifier": "O",
+          "round": -4,
+          "state": "complete",
+          "underway_at": "2024-10-03T10:02:14.777+07:00",
+          "games": [
+            [
+              0,
+              2
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130326,
+            "seed": 8,
+            "display_name": "Tyler (Marian, Tuna, Fiona, Ginger)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3551",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 12,
+          "player2_prereq_identifier": 11,
+          "player1_is_prereq_match_loser": true,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            2
+          ],
+          "winner_id": 243130321,
+          "loser_id": 243130326,
+          "md5": "5d5a7b799e612be35ff19da75193c93a"
+        }
+      ],
+      "4": [
+        {
+          "id": 385132345,
+          "tournament_id": 15194148,
+          "identifier": 14,
+          "raw_identifier": "H",
+          "round": 4,
+          "state": "complete",
+          "underway_at": "2024-10-03T10:11:03.443+07:00",
+          "games": [
+            [
+              2,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 243130320,
+            "seed": 2,
+            "display_name": "Kevin (Sammi, Brad, Dan, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3556",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 243130321,
+            "seed": 3,
+            "display_name": "Mickey (Soren, Callie, Ryan, Katie)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3552",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 12,
+          "player2_prereq_identifier": 13,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            2,
+            1
+          ],
+          "winner_id": 243130320,
+          "loser_id": 243130321,
+          "md5": "2632788cab78d17d7ab4f014f4c76d8c"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

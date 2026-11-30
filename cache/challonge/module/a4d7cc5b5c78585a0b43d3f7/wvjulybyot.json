@@ -1,0 +1,1202 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 13145640,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 13145640,
+        "number": 1,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/13145640/rounds/new_or_edit?number=1&title=Finals"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 325880416,
+          "tournament_id": 13145640,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 205557823,
+            "seed": 1,
+            "display_name": "tried so hard",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "1327",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 205557827,
+            "seed": 2,
+            "display_name": "Kubbillubber Qubbeen",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "1331",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 205557823,
+          "loser_id": 205557827,
+          "md5": "c2c172a0e7f8313ae099b02ba8e1f5ae"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 4591284,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": true,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 2,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1514441,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1514441/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1514441,
+            "number": 2,
+            "title": "Round 2",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 2"
+            ],
+            "href": "/group_stages/1514441/rounds/new_or_edit?group_index=0&number=2&title=Round+2"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1514441,
+            "number": 3,
+            "title": "Round 3",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 3"
+            ],
+            "href": "/group_stages/1514441/rounds/new_or_edit?group_index=0&number=3&title=Round+3"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1514441,
+            "number": 4,
+            "title": "Round 4",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 4"
+            ],
+            "href": "/group_stages/1514441/rounds/new_or_edit?group_index=0&number=4&title=Round+4"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1514441,
+            "number": 5,
+            "title": "Round 5",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 5"
+            ],
+            "href": "/group_stages/1514441/rounds/new_or_edit?group_index=0&number=5&title=Round+5"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 325862726,
+              "tournament_id": 13145640,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460865,
+                "seed": 6,
+                "display_name": "Kubbillubber Qubbeen",
+                "portrait_url": null,
+                "participant_id": 205557827,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1331",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460860,
+                "seed": 1,
+                "display_name": "bi panic",
+                "portrait_url": null,
+                "participant_id": 205557822,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1330",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 24460865,
+              "loser_id": 24460860,
+              "md5": "95f9c5bcf5a191ddc555391a4850e526"
+            },
+            {
+              "id": 325862727,
+              "tournament_id": 13145640,
+              "identifier": 2,
+              "raw_identifier": "B",
+              "round": 1,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460861,
+                "seed": 2,
+                "display_name": "tried so hard",
+                "portrait_url": null,
+                "participant_id": 205557823,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1327",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460864,
+                "seed": 5,
+                "display_name": "Honey In The Bank",
+                "portrait_url": null,
+                "participant_id": 205557826,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1326",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 24460861,
+              "loser_id": 24460864,
+              "md5": "ba9ce9d6b38b25d40a278a670bbd9b0c"
+            },
+            {
+              "id": 325862728,
+              "tournament_id": 13145640,
+              "identifier": 3,
+              "raw_identifier": "C",
+              "round": 1,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460862,
+                "seed": 3,
+                "display_name": "Ayyy Ohhh I'm Tappin Heaah",
+                "portrait_url": null,
+                "participant_id": 205557824,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1328",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460863,
+                "seed": 4,
+                "display_name": "ante up",
+                "portrait_url": null,
+                "participant_id": 205557825,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1329",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 24460863,
+              "loser_id": 24460862,
+              "md5": "97aa7191226270410f812278149aca5f"
+            }
+          ],
+          "2": [
+            {
+              "id": 325862729,
+              "tournament_id": 13145640,
+              "identifier": 4,
+              "raw_identifier": "D",
+              "round": 2,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460864,
+                "seed": 5,
+                "display_name": "Honey In The Bank",
+                "portrait_url": null,
+                "participant_id": 205557826,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1326",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460862,
+                "seed": 3,
+                "display_name": "Ayyy Ohhh I'm Tappin Heaah",
+                "portrait_url": null,
+                "participant_id": 205557824,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1328",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 24460864,
+              "loser_id": 24460862,
+              "md5": "09fe561fb2decb31d649a7b8c14758a8"
+            },
+            {
+              "id": 325862730,
+              "tournament_id": 13145640,
+              "identifier": 5,
+              "raw_identifier": "E",
+              "round": 2,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460863,
+                "seed": 4,
+                "display_name": "ante up",
+                "portrait_url": null,
+                "participant_id": 205557825,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1329",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460865,
+                "seed": 6,
+                "display_name": "Kubbillubber Qubbeen",
+                "portrait_url": null,
+                "participant_id": 205557827,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1331",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 24460865,
+              "loser_id": 24460863,
+              "md5": "2b39ac3e2bdbc8a6c5132a1630c0e8c7"
+            },
+            {
+              "id": 325862731,
+              "tournament_id": 13145640,
+              "identifier": 6,
+              "raw_identifier": "F",
+              "round": 2,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460860,
+                "seed": 1,
+                "display_name": "bi panic",
+                "portrait_url": null,
+                "participant_id": 205557822,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1330",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460861,
+                "seed": 2,
+                "display_name": "tried so hard",
+                "portrait_url": null,
+                "participant_id": 205557823,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1327",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 24460861,
+              "loser_id": 24460860,
+              "md5": "04fae7050106a09ca71632a4b02474e4"
+            }
+          ],
+          "3": [
+            {
+              "id": 325862732,
+              "tournament_id": 13145640,
+              "identifier": 7,
+              "raw_identifier": "G",
+              "round": 3,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460863,
+                "seed": 4,
+                "display_name": "ante up",
+                "portrait_url": null,
+                "participant_id": 205557825,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1329",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460864,
+                "seed": 5,
+                "display_name": "Honey In The Bank",
+                "portrait_url": null,
+                "participant_id": 205557826,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1326",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 24460863,
+              "loser_id": 24460864,
+              "md5": "d55949477f3003df473711c1ccbb2160"
+            },
+            {
+              "id": 325862733,
+              "tournament_id": 13145640,
+              "identifier": 8,
+              "raw_identifier": "H",
+              "round": 3,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460862,
+                "seed": 3,
+                "display_name": "Ayyy Ohhh I'm Tappin Heaah",
+                "portrait_url": null,
+                "participant_id": 205557824,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1328",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460860,
+                "seed": 1,
+                "display_name": "bi panic",
+                "portrait_url": null,
+                "participant_id": 205557822,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1330",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 24460860,
+              "loser_id": 24460862,
+              "md5": "51ec0fe15a8e24876a1901e363b26662"
+            },
+            {
+              "id": 325862734,
+              "tournament_id": 13145640,
+              "identifier": 9,
+              "raw_identifier": "I",
+              "round": 3,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460865,
+                "seed": 6,
+                "display_name": "Kubbillubber Qubbeen",
+                "portrait_url": null,
+                "participant_id": 205557827,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1331",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460861,
+                "seed": 2,
+                "display_name": "tried so hard",
+                "portrait_url": null,
+                "participant_id": 205557823,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1327",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 24460861,
+              "loser_id": 24460865,
+              "md5": "0cbf44db8075470611ed82947bb5b1ff"
+            }
+          ],
+          "4": [
+            {
+              "id": 325862735,
+              "tournament_id": 13145640,
+              "identifier": 10,
+              "raw_identifier": "J",
+              "round": 4,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460861,
+                "seed": 2,
+                "display_name": "tried so hard",
+                "portrait_url": null,
+                "participant_id": 205557823,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1327",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460862,
+                "seed": 3,
+                "display_name": "Ayyy Ohhh I'm Tappin Heaah",
+                "portrait_url": null,
+                "participant_id": 205557824,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1328",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 24460861,
+              "loser_id": 24460862,
+              "md5": "c9c4916789626ca1c2c63bbaad9144f3"
+            },
+            {
+              "id": 325862736,
+              "tournament_id": 13145640,
+              "identifier": 11,
+              "raw_identifier": "K",
+              "round": 4,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460860,
+                "seed": 1,
+                "display_name": "bi panic",
+                "portrait_url": null,
+                "participant_id": 205557822,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1330",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460863,
+                "seed": 4,
+                "display_name": "ante up",
+                "portrait_url": null,
+                "participant_id": 205557825,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1329",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 24460863,
+              "loser_id": 24460860,
+              "md5": "78ec587e991fb12132c7b2fa45d51c9a"
+            },
+            {
+              "id": 325862737,
+              "tournament_id": 13145640,
+              "identifier": 12,
+              "raw_identifier": "L",
+              "round": 4,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460864,
+                "seed": 5,
+                "display_name": "Honey In The Bank",
+                "portrait_url": null,
+                "participant_id": 205557826,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1326",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460865,
+                "seed": 6,
+                "display_name": "Kubbillubber Qubbeen",
+                "portrait_url": null,
+                "participant_id": 205557827,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1331",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 24460865,
+              "loser_id": 24460864,
+              "md5": "92a21cc90ce18902a50f0914aa7c13b0"
+            }
+          ],
+          "5": [
+            {
+              "id": 325862738,
+              "tournament_id": 13145640,
+              "identifier": 13,
+              "raw_identifier": "M",
+              "round": 5,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460863,
+                "seed": 4,
+                "display_name": "ante up",
+                "portrait_url": null,
+                "participant_id": 205557825,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1329",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460861,
+                "seed": 2,
+                "display_name": "tried so hard",
+                "portrait_url": null,
+                "participant_id": 205557823,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1327",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 24460861,
+              "loser_id": 24460863,
+              "md5": "29846f646c389eb961e9df8662b4fc5a"
+            },
+            {
+              "id": 325862739,
+              "tournament_id": 13145640,
+              "identifier": 14,
+              "raw_identifier": "N",
+              "round": 5,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460865,
+                "seed": 6,
+                "display_name": "Kubbillubber Qubbeen",
+                "portrait_url": null,
+                "participant_id": 205557827,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1331",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460862,
+                "seed": 3,
+                "display_name": "Ayyy Ohhh I'm Tappin Heaah",
+                "portrait_url": null,
+                "participant_id": 205557824,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1328",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 24460865,
+              "loser_id": 24460862,
+              "md5": "fcb17f85ba303835f073fd021195ec23"
+            },
+            {
+              "id": 325862740,
+              "tournament_id": 13145640,
+              "identifier": 15,
+              "raw_identifier": "O",
+              "round": 5,
+              "state": "complete",
+              "underway_at": null,
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 24460864,
+                "seed": 5,
+                "display_name": "Honey In The Bank",
+                "portrait_url": null,
+                "participant_id": 205557826,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1326",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 24460860,
+                "seed": 1,
+                "display_name": "bi panic",
+                "portrait_url": null,
+                "participant_id": 205557822,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "1330",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 24460864,
+              "loser_id": 24460860,
+              "md5": "22be8a731cf45b6789f9f4fa91993ea8"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored minus points given up' data-toggle='tooltip'>\nPts Diff\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\ntried so hard\n</td>\n<td class='text-center'>\n13\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n11\n</td>\n<td class='text-center -no-wrap'>\n5 - 0 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862727\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862731\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862734\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862735\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862738\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nKubbillubber Qubbeen\n</td>\n<td class='text-center'>\n10\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center -no-wrap'>\n4 - 1 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862726\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862730\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862734\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862737\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862739\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>3</td>\n<td class='participant text-center'>\nante up\n</td>\n<td class='text-center'>\n10\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center -no-wrap'>\n3 - 2 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862728\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862730\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862732\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862736\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862738\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>4</td>\n<td class='participant text-center'>\nHoney In The Bank\n</td>\n<td class='text-center'>\n8\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center -no-wrap'>\n2 - 3 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862727\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862729\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862732\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862737\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862740\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>5</td>\n<td class='participant text-center'>\nbi panic\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n-11\n</td>\n<td class='text-center -no-wrap'>\n1 - 4 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862726\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862731\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862733\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"325862736\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862740\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>6</td>\n<td class='participant text-center'>\nAyyy Ohhh I'm Tappin Heaah\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n-11\n</td>\n<td class='text-center -no-wrap'>\n0 - 5 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"325862728\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862729\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862733\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862735\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"325862739\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

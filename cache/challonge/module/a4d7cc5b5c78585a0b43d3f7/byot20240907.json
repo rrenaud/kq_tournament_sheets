@@ -1,0 +1,1342 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 15084522,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 15084522,
+        "number": 1,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/15084522/rounds/new_or_edit?number=1&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 15084522,
+        "number": 2,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/15084522/rounds/new_or_edit?number=2&title=Finals"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 382371483,
+          "tournament_id": 15084522,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-09-07T17:10:43.404-05:00",
+          "games": [
+            [
+              3,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 241076007,
+            "seed": 1,
+            "display_name": "New cake recipe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3450",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 241076006,
+            "seed": 4,
+            "display_name": "New York Dolls",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3448",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 241076007,
+          "loser_id": 241076006,
+          "md5": "98124c1d2150ed82688e88b55e824175"
+        },
+        {
+          "id": 382371484,
+          "tournament_id": 15084522,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": "2024-09-07T17:17:57.211-05:00",
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 241076008,
+            "seed": 2,
+            "display_name": "Real Hot Girl Shit \ud83d\udd25",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3449",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 241076003,
+            "seed": 3,
+            "display_name": "G(et) WR(e)KT",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3451",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 241076008,
+          "loser_id": 241076003,
+          "md5": "eda87b4225ed6afbb4ec3fc76bfe27e7"
+        }
+      ],
+      "2": [
+        {
+          "id": 382371485,
+          "tournament_id": 15084522,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 2,
+          "state": "complete",
+          "underway_at": "2024-09-07T17:33:35.809-05:00",
+          "games": [
+            [
+              3,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 241076007,
+            "seed": 1,
+            "display_name": "New cake recipe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3450",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 241076008,
+            "seed": 2,
+            "display_name": "Real Hot Girl Shit \ud83d\udd25",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "3449",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            0
+          ],
+          "winner_id": 241076007,
+          "loser_id": 241076008,
+          "md5": "98913b2f693725d3dd782340c8be6da0"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 5655106,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": true,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 4,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1798462,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1798462/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1798462,
+            "number": 2,
+            "title": "Round 2",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 2"
+            ],
+            "href": "/group_stages/1798462/rounds/new_or_edit?group_index=0&number=2&title=Round+2"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1798462,
+            "number": 3,
+            "title": "Round 3",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 3"
+            ],
+            "href": "/group_stages/1798462/rounds/new_or_edit?group_index=0&number=3&title=Round+3"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1798462,
+            "number": 4,
+            "title": "Round 4",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 4"
+            ],
+            "href": "/group_stages/1798462/rounds/new_or_edit?group_index=0&number=4&title=Round+4"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1798462,
+            "number": 5,
+            "title": "Round 5",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 5"
+            ],
+            "href": "/group_stages/1798462/rounds/new_or_edit?group_index=0&number=5&title=Round+5"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 382354496,
+              "tournament_id": 15084522,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2024-09-07T14:10:20.149-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408785,
+                "seed": 6,
+                "display_name": "whose on f\u00fcrst",
+                "portrait_url": null,
+                "participant_id": 241076009,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3447",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408780,
+                "seed": 1,
+                "display_name": "G(et) WR(e)KT",
+                "portrait_url": null,
+                "participant_id": 241076003,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3451",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408780,
+              "loser_id": 30408785,
+              "md5": "fce013bacc7d1d1c8e6f71152e069d96"
+            },
+            {
+              "id": 382354497,
+              "tournament_id": 15084522,
+              "identifier": 2,
+              "raw_identifier": "B",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2024-09-07T14:20:15.489-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408781,
+                "seed": 2,
+                "display_name": "Here For The Wrong Reasons",
+                "portrait_url": null,
+                "participant_id": 241076005,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3453",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408784,
+                "seed": 5,
+                "display_name": "Real Hot Girl Shit \ud83d\udd25",
+                "portrait_url": null,
+                "participant_id": 241076008,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3449",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408784,
+              "loser_id": 30408781,
+              "md5": "8fdc3713a31131972b4c64dabef1974c"
+            },
+            {
+              "id": 382354498,
+              "tournament_id": 15084522,
+              "identifier": 3,
+              "raw_identifier": "C",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2024-09-07T14:33:24.150-05:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408782,
+                "seed": 3,
+                "display_name": "New York Dolls",
+                "portrait_url": null,
+                "participant_id": 241076006,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3448",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408783,
+                "seed": 4,
+                "display_name": "New cake recipe",
+                "portrait_url": null,
+                "participant_id": 241076007,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3450",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 30408783,
+              "loser_id": 30408782,
+              "md5": "db1f9bc3ffaa49122854459e9b2e0b55"
+            }
+          ],
+          "2": [
+            {
+              "id": 382354499,
+              "tournament_id": 15084522,
+              "identifier": 4,
+              "raw_identifier": "D",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2024-09-07T14:43:33.437-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408784,
+                "seed": 5,
+                "display_name": "Real Hot Girl Shit \ud83d\udd25",
+                "portrait_url": null,
+                "participant_id": 241076008,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3449",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408782,
+                "seed": 3,
+                "display_name": "New York Dolls",
+                "portrait_url": null,
+                "participant_id": 241076006,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3448",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408782,
+              "loser_id": 30408784,
+              "md5": "894c8640efc73a0e67a58a9fe622b283"
+            },
+            {
+              "id": 382354500,
+              "tournament_id": 15084522,
+              "identifier": 5,
+              "raw_identifier": "E",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2024-09-07T14:52:47.068-05:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408783,
+                "seed": 4,
+                "display_name": "New cake recipe",
+                "portrait_url": null,
+                "participant_id": 241076007,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3450",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408785,
+                "seed": 6,
+                "display_name": "whose on f\u00fcrst",
+                "portrait_url": null,
+                "participant_id": 241076009,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3447",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 30408783,
+              "loser_id": 30408785,
+              "md5": "6657d83da45693cba3a7b12b46e6e37b"
+            },
+            {
+              "id": 382354501,
+              "tournament_id": 15084522,
+              "identifier": 6,
+              "raw_identifier": "F",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2024-09-07T15:04:55.336-05:00",
+              "games": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408780,
+                "seed": 1,
+                "display_name": "G(et) WR(e)KT",
+                "portrait_url": null,
+                "participant_id": 241076003,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3451",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408781,
+                "seed": 2,
+                "display_name": "Here For The Wrong Reasons",
+                "portrait_url": null,
+                "participant_id": 241076005,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3453",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                3,
+                0
+              ],
+              "winner_id": 30408780,
+              "loser_id": 30408781,
+              "md5": "7f5f48598d828087b41f17eadff04d03"
+            }
+          ],
+          "3": [
+            {
+              "id": 382354502,
+              "tournament_id": 15084522,
+              "identifier": 7,
+              "raw_identifier": "G",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2024-09-07T15:16:12.674-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408783,
+                "seed": 4,
+                "display_name": "New cake recipe",
+                "portrait_url": null,
+                "participant_id": 241076007,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3450",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408784,
+                "seed": 5,
+                "display_name": "Real Hot Girl Shit \ud83d\udd25",
+                "portrait_url": null,
+                "participant_id": 241076008,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3449",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408784,
+              "loser_id": 30408783,
+              "md5": "94d13f95ebfeba22afc3dfba52926099"
+            },
+            {
+              "id": 382354503,
+              "tournament_id": 15084522,
+              "identifier": 8,
+              "raw_identifier": "H",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2024-09-07T15:28:51.421-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408782,
+                "seed": 3,
+                "display_name": "New York Dolls",
+                "portrait_url": null,
+                "participant_id": 241076006,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3448",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408780,
+                "seed": 1,
+                "display_name": "G(et) WR(e)KT",
+                "portrait_url": null,
+                "participant_id": 241076003,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3451",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408780,
+              "loser_id": 30408782,
+              "md5": "a1de3209808e21118ed0e2decda2a129"
+            },
+            {
+              "id": 382354504,
+              "tournament_id": 15084522,
+              "identifier": 9,
+              "raw_identifier": "I",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2024-09-07T15:35:57.819-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408785,
+                "seed": 6,
+                "display_name": "whose on f\u00fcrst",
+                "portrait_url": null,
+                "participant_id": 241076009,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3447",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408781,
+                "seed": 2,
+                "display_name": "Here For The Wrong Reasons",
+                "portrait_url": null,
+                "participant_id": 241076005,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3453",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408781,
+              "loser_id": 30408785,
+              "md5": "7f674ff3df60ee20ca17fbfcf76f0694"
+            }
+          ],
+          "4": [
+            {
+              "id": 382354505,
+              "tournament_id": 15084522,
+              "identifier": 10,
+              "raw_identifier": "J",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2024-09-07T15:53:06.640-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408781,
+                "seed": 2,
+                "display_name": "Here For The Wrong Reasons",
+                "portrait_url": null,
+                "participant_id": 241076005,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3453",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408782,
+                "seed": 3,
+                "display_name": "New York Dolls",
+                "portrait_url": null,
+                "participant_id": 241076006,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3448",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408782,
+              "loser_id": 30408781,
+              "md5": "2ab358e4959c9a75fe180a43ff5de576"
+            },
+            {
+              "id": 382354506,
+              "tournament_id": 15084522,
+              "identifier": 11,
+              "raw_identifier": "K",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2024-09-07T16:02:47.200-05:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408780,
+                "seed": 1,
+                "display_name": "G(et) WR(e)KT",
+                "portrait_url": null,
+                "participant_id": 241076003,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3451",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408783,
+                "seed": 4,
+                "display_name": "New cake recipe",
+                "portrait_url": null,
+                "participant_id": 241076007,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3450",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 30408783,
+              "loser_id": 30408780,
+              "md5": "8b0695ba6ba94b7089a0526c8974f10b"
+            },
+            {
+              "id": 382354507,
+              "tournament_id": 15084522,
+              "identifier": 12,
+              "raw_identifier": "L",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2024-09-07T16:12:02.977-05:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408784,
+                "seed": 5,
+                "display_name": "Real Hot Girl Shit \ud83d\udd25",
+                "portrait_url": null,
+                "participant_id": 241076008,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3449",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408785,
+                "seed": 6,
+                "display_name": "whose on f\u00fcrst",
+                "portrait_url": null,
+                "participant_id": 241076009,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3447",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 30408784,
+              "loser_id": 30408785,
+              "md5": "04246c5c6bd86f5210c22d03501a700e"
+            }
+          ],
+          "5": [
+            {
+              "id": 382354508,
+              "tournament_id": 15084522,
+              "identifier": 13,
+              "raw_identifier": "M",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2024-09-07T16:28:14.347-05:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408783,
+                "seed": 4,
+                "display_name": "New cake recipe",
+                "portrait_url": null,
+                "participant_id": 241076007,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3450",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408781,
+                "seed": 2,
+                "display_name": "Here For The Wrong Reasons",
+                "portrait_url": null,
+                "participant_id": 241076005,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3453",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 30408783,
+              "loser_id": 30408781,
+              "md5": "f7a8e7f69269ce3c46449df076f6f6ca"
+            },
+            {
+              "id": 382354509,
+              "tournament_id": 15084522,
+              "identifier": 14,
+              "raw_identifier": "N",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2024-09-07T16:42:04.833-05:00",
+              "games": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408785,
+                "seed": 6,
+                "display_name": "whose on f\u00fcrst",
+                "portrait_url": null,
+                "participant_id": 241076009,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3447",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408782,
+                "seed": 3,
+                "display_name": "New York Dolls",
+                "portrait_url": null,
+                "participant_id": 241076006,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3448",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                3
+              ],
+              "winner_id": 30408782,
+              "loser_id": 30408785,
+              "md5": "e607dd6abff812d6b28da5de4e58c0e4"
+            },
+            {
+              "id": 382354510,
+              "tournament_id": 15084522,
+              "identifier": 15,
+              "raw_identifier": "O",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2024-09-07T16:58:00.373-05:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 30408784,
+                "seed": 5,
+                "display_name": "Real Hot Girl Shit \ud83d\udd25",
+                "portrait_url": null,
+                "participant_id": 241076008,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3449",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 30408780,
+                "seed": 1,
+                "display_name": "G(et) WR(e)KT",
+                "portrait_url": null,
+                "participant_id": 241076003,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "3451",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 30408784,
+              "loser_id": 30408780,
+              "md5": "22421006f983e13792c7fd1cd56b21cd"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored minus points given up' data-toggle='tooltip'>\nPts Diff\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nNew cake recipe\n</td>\n<td class='text-center'>\n11\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n7\n</td>\n<td class='text-center -no-wrap'>\n4 - 1 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354498\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354500\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354502\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354506\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354508\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nReal Hot Girl Shit \ud83d\udd25\n</td>\n<td class='text-center'>\n9\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center -no-wrap'>\n4 - 1 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354497\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354499\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354502\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354507\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354510\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>3</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nG(et) WR(e)KT\n</td>\n<td class='text-center'>\n9\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center -no-wrap'>\n3 - 2 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354496\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354501\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354503\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354506\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354510\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>4</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nNew York Dolls\n</td>\n<td class='text-center'>\n8\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center -no-wrap'>\n3 - 2 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354498\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354499\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354503\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354505\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354509\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>5</td>\n<td class='participant text-center'>\nHere For The Wrong Reasons\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n-5\n</td>\n<td class='text-center -no-wrap'>\n1 - 4 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354497\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354501\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354504\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"382354505\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354508\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>6</td>\n<td class='participant text-center'>\nwhose on f\u00fcrst\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n-9\n</td>\n<td class='text-center -no-wrap'>\n0 - 5 - 0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"382354496\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354500\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354504\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354507\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"382354509\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

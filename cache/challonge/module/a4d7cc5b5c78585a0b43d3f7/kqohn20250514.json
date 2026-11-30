@@ -1,0 +1,1202 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 16225287,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": true,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": true,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2291407,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "admin_ids": [
+        2291407,
+        3892854,
+        6748327,
+        6884090,
+        531976,
+        6528108,
+        6318068,
+        1888944,
+        5964724,
+        3682573,
+        2291407,
+        5306979
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 100,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 16225287,
+        "number": 1,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/16225287/rounds/new_or_edit?number=1&title=Finals"
+      }
+    ],
+    "third_place_match": null,
+    "consolation_matches": [],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 412195121,
+          "tournament_id": 16225287,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              3,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": true,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 262430531,
+            "seed": 1,
+            "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4713",
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 262430529,
+            "seed": 2,
+            "display_name": "Daph (Kunal, Tuna, June, SUB)",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": "4716",
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            3,
+            1
+          ],
+          "winner_id": 262430531,
+          "loser_id": 262430529,
+          "md5": "f7f6b41d468901d53987471c74ab276c"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "requested_plotter": "MatchPlotter",
+        "tournament": {
+          "id": 6650815,
+          "state": "complete",
+          "tournament_type": "round robin",
+          "quick_advance": false,
+          "hide_seeds": true,
+          "hide_identifiers": false,
+          "show_station_and_time": false,
+          "animated": true,
+          "accept_attachments": false,
+          "participant_count_to_advance": 2,
+          "owner_ids": [],
+          "admin_ids": [],
+          "participants_swappable": false,
+          "progress_meter": 0,
+          "group_stage_progress_meter": 0,
+          "grand_finals_modifier": null,
+          "predict_the_losers_bracket": false,
+          "voting_underway": false,
+          "is_team": false,
+          "split_participants": false,
+          "participants_per_match": 2,
+          "only_start_matches_with_stations": false,
+          "has_rankings": false
+        },
+        "rounds": [
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1974620,
+            "number": 1,
+            "title": "Round 1",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 1"
+            ],
+            "href": "/group_stages/1974620/rounds/new_or_edit?group_index=0&number=1&title=Round+1"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1974620,
+            "number": 2,
+            "title": "Round 2",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 2"
+            ],
+            "href": "/group_stages/1974620/rounds/new_or_edit?group_index=0&number=2&title=Round+2"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1974620,
+            "number": 3,
+            "title": "Round 3",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 3"
+            ],
+            "href": "/group_stages/1974620/rounds/new_or_edit?group_index=0&number=3&title=Round+3"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1974620,
+            "number": 4,
+            "title": "Round 4",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 4"
+            ],
+            "href": "/group_stages/1974620/rounds/new_or_edit?group_index=0&number=4&title=Round+4"
+          },
+          {
+            "id": null,
+            "stage_type": "GroupStage",
+            "stage_id": 1974620,
+            "number": 5,
+            "title": "Round 5",
+            "description": null,
+            "best_of": 1,
+            "created_at": null,
+            "updated_at": null,
+            "group_index": null,
+            "title_lines": [
+              "Round 5"
+            ],
+            "href": "/group_stages/1974620/rounds/new_or_edit?group_index=0&number=5&title=Round+5"
+          }
+        ],
+        "third_place_match": null,
+        "consolation_matches": [],
+        "matches_by_round": {
+          "1": [
+            {
+              "id": 412184184,
+              "tournament_id": 16225287,
+              "identifier": 1,
+              "raw_identifier": "A",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-05-15T08:50:38.612+08:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716455,
+                "seed": 6,
+                "display_name": "Tyler (Regan, Paul, Brian T, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430534,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4712",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716450,
+                "seed": 1,
+                "display_name": "Daph (Kunal, Tuna, June, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430529,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4716",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 35716450,
+              "loser_id": 35716455,
+              "md5": "5c7adf73887cec0ed43eab5c2ee4e16e"
+            },
+            {
+              "id": 412184185,
+              "tournament_id": 16225287,
+              "identifier": 2,
+              "raw_identifier": "B",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-05-15T08:59:54.842+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716451,
+                "seed": 2,
+                "display_name": "Leo (Marnie, Sammi, Kava, Chais)",
+                "portrait_url": null,
+                "participant_id": 262430530,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4714",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716454,
+                "seed": 5,
+                "display_name": "Rod (Gino, Blaze, Jordan, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430533,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4715",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 35716451,
+              "loser_id": 35716454,
+              "md5": "a64137df5c6204f0d4bbe3feb7120d64"
+            },
+            {
+              "id": 412184186,
+              "tournament_id": 16225287,
+              "identifier": 3,
+              "raw_identifier": "C",
+              "round": 1,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:09:59.174+08:00",
+              "games": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716452,
+                "seed": 3,
+                "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+                "portrait_url": null,
+                "participant_id": 262430531,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4713",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716453,
+                "seed": 4,
+                "display_name": "Richard (HP, Mugdha, Henry, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430532,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4711",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                0
+              ],
+              "winner_id": 35716452,
+              "loser_id": 35716453,
+              "md5": "dc986027861729c169d4bf70581d9461"
+            }
+          ],
+          "2": [
+            {
+              "id": 412184187,
+              "tournament_id": 16225287,
+              "identifier": 4,
+              "raw_identifier": "D",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:16:16.341+08:00",
+              "games": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716454,
+                "seed": 5,
+                "display_name": "Rod (Gino, Blaze, Jordan, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430533,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4715",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716452,
+                "seed": 3,
+                "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+                "portrait_url": null,
+                "participant_id": 262430531,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4713",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                2
+              ],
+              "winner_id": 35716452,
+              "loser_id": 35716454,
+              "md5": "1c03ffd83c9afcf71e0378cc6216a74f"
+            },
+            {
+              "id": 412184188,
+              "tournament_id": 16225287,
+              "identifier": 5,
+              "raw_identifier": "E",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:22:02.469+08:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716453,
+                "seed": 4,
+                "display_name": "Richard (HP, Mugdha, Henry, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430532,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4711",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716455,
+                "seed": 6,
+                "display_name": "Tyler (Regan, Paul, Brian T, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430534,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4712",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 35716455,
+              "loser_id": 35716453,
+              "md5": "88a22bd0d3f18a0be2bc7e54dc545567"
+            },
+            {
+              "id": 412184189,
+              "tournament_id": 16225287,
+              "identifier": 6,
+              "raw_identifier": "F",
+              "round": 2,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:32:12.638+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716450,
+                "seed": 1,
+                "display_name": "Daph (Kunal, Tuna, June, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430529,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4716",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716451,
+                "seed": 2,
+                "display_name": "Leo (Marnie, Sammi, Kava, Chais)",
+                "portrait_url": null,
+                "participant_id": 262430530,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4714",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 35716450,
+              "loser_id": 35716451,
+              "md5": "f12fe0bdf80965f5c29a0e2bedbac4cf"
+            }
+          ],
+          "3": [
+            {
+              "id": 412184190,
+              "tournament_id": 16225287,
+              "identifier": 7,
+              "raw_identifier": "G",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:45:19.848+08:00",
+              "games": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716453,
+                "seed": 4,
+                "display_name": "Richard (HP, Mugdha, Henry, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430532,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4711",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716454,
+                "seed": 5,
+                "display_name": "Rod (Gino, Blaze, Jordan, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430533,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4715",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                2
+              ],
+              "winner_id": 35716454,
+              "loser_id": 35716453,
+              "md5": "53c0c62503f21812f5098967872405d6"
+            },
+            {
+              "id": 412184191,
+              "tournament_id": 16225287,
+              "identifier": 8,
+              "raw_identifier": "H",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-05-15T09:51:48.232+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716452,
+                "seed": 3,
+                "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+                "portrait_url": null,
+                "participant_id": 262430531,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4713",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716450,
+                "seed": 1,
+                "display_name": "Daph (Kunal, Tuna, June, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430529,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4716",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 35716452,
+              "loser_id": 35716450,
+              "md5": "991255ab027587c37198dc6afceb671e"
+            },
+            {
+              "id": 412184192,
+              "tournament_id": 16225287,
+              "identifier": 9,
+              "raw_identifier": "I",
+              "round": 3,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:03:11.199+08:00",
+              "games": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716455,
+                "seed": 6,
+                "display_name": "Tyler (Regan, Paul, Brian T, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430534,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4712",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716451,
+                "seed": 2,
+                "display_name": "Leo (Marnie, Sammi, Kava, Chais)",
+                "portrait_url": null,
+                "participant_id": 262430530,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4714",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                2
+              ],
+              "winner_id": 35716451,
+              "loser_id": 35716455,
+              "md5": "2363d3f2fc725cfdd791bded19755571"
+            }
+          ],
+          "4": [
+            {
+              "id": 412184193,
+              "tournament_id": 16225287,
+              "identifier": 10,
+              "raw_identifier": "J",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:13:15.531+08:00",
+              "games": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716451,
+                "seed": 2,
+                "display_name": "Leo (Marnie, Sammi, Kava, Chais)",
+                "portrait_url": null,
+                "participant_id": 262430530,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4714",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716452,
+                "seed": 3,
+                "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+                "portrait_url": null,
+                "participant_id": 262430531,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4713",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                2
+              ],
+              "winner_id": 35716452,
+              "loser_id": 35716451,
+              "md5": "009e41afbe4d357fcd40c7a5e29e9759"
+            },
+            {
+              "id": 412184194,
+              "tournament_id": 16225287,
+              "identifier": 11,
+              "raw_identifier": "K",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:21:16.670+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716450,
+                "seed": 1,
+                "display_name": "Daph (Kunal, Tuna, June, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430529,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4716",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716453,
+                "seed": 4,
+                "display_name": "Richard (HP, Mugdha, Henry, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430532,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4711",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 35716450,
+              "loser_id": 35716453,
+              "md5": "dae982574aab6507878dcdefb961f959"
+            },
+            {
+              "id": 412184195,
+              "tournament_id": 16225287,
+              "identifier": 12,
+              "raw_identifier": "L",
+              "round": 4,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:29:02.956+08:00",
+              "games": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716454,
+                "seed": 5,
+                "display_name": "Rod (Gino, Blaze, Jordan, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430533,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4715",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716455,
+                "seed": 6,
+                "display_name": "Tyler (Regan, Paul, Brian T, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430534,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4712",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                2,
+                1
+              ],
+              "winner_id": 35716454,
+              "loser_id": 35716455,
+              "md5": "e1e71ac30c9d061962506ca014c316f1"
+            }
+          ],
+          "5": [
+            {
+              "id": 412184196,
+              "tournament_id": 16225287,
+              "identifier": 13,
+              "raw_identifier": "M",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:37:49.530+08:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716453,
+                "seed": 4,
+                "display_name": "Richard (HP, Mugdha, Henry, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430532,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4711",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716451,
+                "seed": 2,
+                "display_name": "Leo (Marnie, Sammi, Kava, Chais)",
+                "portrait_url": null,
+                "participant_id": 262430530,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4714",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 35716451,
+              "loser_id": 35716453,
+              "md5": "575dde3373cd94ed1c8ed641ca61bb43"
+            },
+            {
+              "id": 412184197,
+              "tournament_id": 16225287,
+              "identifier": 14,
+              "raw_identifier": "N",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-05-15T10:51:27.903+08:00",
+              "games": [
+                [
+                  1,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716455,
+                "seed": 6,
+                "display_name": "Tyler (Regan, Paul, Brian T, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430534,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4712",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716452,
+                "seed": 3,
+                "display_name": "Ram (Soren, Jeffrey, Robin, Alfred N)",
+                "portrait_url": null,
+                "participant_id": 262430531,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4713",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                1,
+                2
+              ],
+              "winner_id": 35716452,
+              "loser_id": 35716455,
+              "md5": "e11e5bc3b60b521731561605e6019392"
+            },
+            {
+              "id": 412184198,
+              "tournament_id": 16225287,
+              "identifier": 15,
+              "raw_identifier": "O",
+              "round": 5,
+              "state": "complete",
+              "underway_at": "2025-05-15T11:02:12.614+08:00",
+              "games": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "editable_by_user_ids": [],
+              "has_attachment": true,
+              "is_group_match": true,
+              "forfeited": null,
+              "station": null,
+              "queued_for_station": null,
+              "scheduled_time": null,
+              "shareable": false,
+              "has_chat": false,
+              "player1": {
+                "id": 35716454,
+                "seed": 5,
+                "display_name": "Rod (Gino, Blaze, Jordan, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430533,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4715",
+                "integration_uids": null
+              },
+              "player2": {
+                "id": 35716450,
+                "seed": 1,
+                "display_name": "Daph (Kunal, Tuna, June, SUB)",
+                "portrait_url": null,
+                "participant_id": 262430529,
+                "quick_added": false,
+                "team_members": null,
+                "active": true,
+                "misc": "4716",
+                "integration_uids": null
+              },
+              "player1_prereq_identifier": null,
+              "player2_prereq_identifier": null,
+              "player1_is_prereq_match_loser": false,
+              "player2_is_prereq_match_loser": false,
+              "player1_placeholder_text": null,
+              "player2_placeholder_text": null,
+              "scores": [
+                0,
+                2
+              ],
+              "winner_id": 35716450,
+              "loser_id": 35716454,
+              "md5": "3ca2c3d124a5138d147f475fd8a7e7e9"
+            }
+          ]
+        },
+        "groups": [],
+        "name": "Group A",
+        "scorecard_html": "<div class='standings-container'>\n<table class='striped-table -light -padbody limited_width standings'>\n<thead>\n<tr>\n<th class='text-center'>\nRank\n</th>\n<th class='text-center'>\nParticipant\n</th>\n<th class='ranking-1 text-center'>\n<span class='tip stat-tip' data-title='Match record: Wins - Losses - Ties' data-toggle='tooltip'>\nMatch W-L-T\n</span>\n</th>\n<th class='ranking-2 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored minus points given up' data-toggle='tooltip'>\nPts Diff\n</span>\n</th>\n<th class='ranking-3 text-center'>\n<span class='tip stat-tip' data-title='Number of match wins against tied opponents' data-toggle='tooltip'>\nTB\n</span>\n</th>\n<th class='ranking-4 text-center'>\n<span class='tip stat-tip' data-title='Total number of points scored' data-toggle='tooltip'>\nPts\n</span>\n</th>\n<th class='ranking-5 text-center'>\n<span class='tip stat-tip' data-title='Game/Set wins (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Wins\n</span>\n</th>\n<th class='text-center'>\n<span class='tip stat-tip' data-title='Game/Set ties (each set of scores reported represents a Game/Set)' data-toggle='tooltip'>\nSet Ties\n</span>\n</th>\n<th class='match-history'>Match History</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class='text-center'>1</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nRam (Soren, Jeffrey, Robin, Alfred N)\n</td>\n<td class='text-center -no-wrap'>\n5 - 0 - 0\n</td>\n<td class='text-center'>\n8\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n10\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184186\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184187\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184191\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184193\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184197\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>2</td>\n<td class='participant text-center'>\n<span class='label label-info'>Advanced</span>\nDaph (Kunal, Tuna, June, SUB)\n</td>\n<td class='text-center -no-wrap'>\n4 - 1 - 0\n</td>\n<td class='text-center'>\n4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n9\n</td>\n<td class='text-center'>\n4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184184\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184189\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184191\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184194\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184198\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>3</td>\n<td class='participant text-center'>\nLeo (Marnie, Sammi, Kava, Chais)\n</td>\n<td class='text-center -no-wrap'>\n3 - 2 - 0\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n7\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184185\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184189\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184192\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184193\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184196\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>4</td>\n<td class='participant text-center'>\nRod (Gino, Blaze, Jordan, SUB)\n</td>\n<td class='text-center -no-wrap'>\n2 - 3 - 0\n</td>\n<td class='text-center'>\n-2\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center'>\n2\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184185\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184187\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184190\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184195\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184198\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>5</td>\n<td class='participant text-center'>\nTyler (Regan, Paul, Brian T, SUB)\n</td>\n<td class='text-center -no-wrap'>\n1 - 4 - 0\n</td>\n<td class='text-center'>\n-4\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n5\n</td>\n<td class='text-center'>\n1\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184184\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184188\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -win\">W</div></a>\n<a class=\"match-report\" data-match-id=\"412184192\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184195\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184197\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n<tr>\n<td class='text-center'>6</td>\n<td class='participant text-center'>\nRichard (HP, Mugdha, Henry, SUB)\n</td>\n<td class='text-center -no-wrap'>\n0 - 5 - 0\n</td>\n<td class='text-center'>\n-7\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n3\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='text-center'>\n0\n</td>\n<td class='match-history'>\n<a class=\"match-report\" data-match-id=\"412184186\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184188\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184190\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184194\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n<a class=\"match-report\" data-match-id=\"412184196\" data-match-state=\"complete\" data-active-tab=\"matchDetails\" data-tournament-type=\"round robin\" data-tournament-is-team=\"false\" data-tournament-voting-underway=\"false\" data-quick-advance=\"false\" data-tournament-accepts-attachments=\"true\" data-can-report=\"false\" data-is-an-admin=\"false\" href=\"javascript:void(0)\"><div class=\"trend-box -loss\">L</div></a>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n\n"
+      }
+    ]
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": true,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}

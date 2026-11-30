@@ -1,0 +1,662 @@
+{
+  "CurrentUserStore": {
+    "locale": "en",
+    "is_superadmin": false
+  },
+  "TournamentStore": {
+    "requested_plotter": "SingleEliminationBracketPlotter",
+    "tournament": {
+      "id": 7238167,
+      "state": "complete",
+      "tournament_type": "single elimination",
+      "quick_advance": false,
+      "hide_seeds": false,
+      "hide_identifiers": false,
+      "show_station_and_time": false,
+      "animated": true,
+      "accept_attachments": false,
+      "participant_count_to_advance": 1,
+      "owner_ids": [
+        2834226
+      ],
+      "admin_ids": [
+        2834226,
+        3701711
+      ],
+      "participants_swappable": false,
+      "progress_meter": 100,
+      "group_stage_progress_meter": 0,
+      "grand_finals_modifier": null,
+      "predict_the_losers_bracket": false,
+      "voting_underway": false,
+      "is_team": false,
+      "split_participants": false,
+      "participants_per_match": 2,
+      "only_start_matches_with_stations": null,
+      "has_rankings": false
+    },
+    "rounds": [
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7238167,
+        "number": 1,
+        "title": "Round 1",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Round 1"
+        ],
+        "href": "/tournaments/7238167/rounds/new_or_edit?number=1&title=Round+1"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7238167,
+        "number": 2,
+        "title": "Semifinals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Semifinals"
+        ],
+        "href": "/tournaments/7238167/rounds/new_or_edit?number=2&title=Semifinals"
+      },
+      {
+        "id": null,
+        "stage_type": "Tournament",
+        "stage_id": 7238167,
+        "number": 3,
+        "title": "Finals",
+        "description": null,
+        "best_of": 1,
+        "created_at": null,
+        "updated_at": null,
+        "group_index": null,
+        "title_lines": [
+          "Finals"
+        ],
+        "href": "/tournaments/7238167/rounds/new_or_edit?number=3&title=Finals"
+      }
+    ],
+    "third_place_match": {
+      "id": 173451785,
+      "tournament_id": 7238167,
+      "identifier": 8,
+      "raw_identifier": "3P",
+      "round": 0,
+      "state": "complete",
+      "underway_at": null,
+      "games": [
+        [
+          0,
+          1
+        ]
+      ],
+      "editable_by_user_ids": [],
+      "has_attachment": false,
+      "is_group_match": false,
+      "forfeited": false,
+      "station": null,
+      "queued_for_station": null,
+      "scheduled_time": null,
+      "shareable": false,
+      "has_chat": false,
+      "player1": {
+        "id": 105167653,
+        "seed": 5,
+        "display_name": "Sting Operation",
+        "portrait_url": null,
+        "participant_id": null,
+        "quick_added": false,
+        "team_members": null,
+        "active": true,
+        "misc": null,
+        "integration_uids": null
+      },
+      "player2": {
+        "id": 105167607,
+        "seed": 2,
+        "display_name": "Queen's Tribe",
+        "portrait_url": null,
+        "participant_id": null,
+        "quick_added": false,
+        "team_members": null,
+        "active": true,
+        "misc": null,
+        "integration_uids": null
+      },
+      "player1_prereq_identifier": 5,
+      "player2_prereq_identifier": 6,
+      "player1_is_prereq_match_loser": true,
+      "player2_is_prereq_match_loser": true,
+      "player1_placeholder_text": null,
+      "player2_placeholder_text": null,
+      "scores": [
+        0,
+        1
+      ],
+      "winner_id": 105167607,
+      "loser_id": 105167653
+    },
+    "consolation_matches": [
+      {
+        "id": 173451785,
+        "tournament_id": 7238167,
+        "identifier": 8,
+        "raw_identifier": "3P",
+        "round": 0,
+        "state": "complete",
+        "underway_at": null,
+        "games": [
+          [
+            0,
+            1
+          ]
+        ],
+        "editable_by_user_ids": [],
+        "has_attachment": false,
+        "is_group_match": false,
+        "forfeited": false,
+        "station": null,
+        "queued_for_station": null,
+        "scheduled_time": null,
+        "shareable": false,
+        "has_chat": false,
+        "player1": {
+          "id": 105167653,
+          "seed": 5,
+          "display_name": "Sting Operation",
+          "portrait_url": null,
+          "participant_id": null,
+          "quick_added": false,
+          "team_members": null,
+          "active": true,
+          "misc": null,
+          "integration_uids": null
+        },
+        "player2": {
+          "id": 105167607,
+          "seed": 2,
+          "display_name": "Queen's Tribe",
+          "portrait_url": null,
+          "participant_id": null,
+          "quick_added": false,
+          "team_members": null,
+          "active": true,
+          "misc": null,
+          "integration_uids": null
+        },
+        "player1_prereq_identifier": 5,
+        "player2_prereq_identifier": 6,
+        "player1_is_prereq_match_loser": true,
+        "player2_is_prereq_match_loser": true,
+        "player1_placeholder_text": null,
+        "player2_placeholder_text": null,
+        "scores": [
+          0,
+          1
+        ],
+        "winner_id": 105167607,
+        "loser_id": 105167653,
+        "md5": "a605b5296136166bef48da2c7d367a92"
+      }
+    ],
+    "matches_by_round": {
+      "1": [
+        {
+          "id": 173451778,
+          "tournament_id": 7238167,
+          "identifier": 1,
+          "raw_identifier": "A",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": null,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167604,
+            "seed": 1,
+            "display_name": "Fire Nation",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167671,
+            "seed": 8,
+            "display_name": "BHGBees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            0
+          ],
+          "winner_id": 105167604,
+          "loser_id": 105167671,
+          "md5": "ba7fcad20ec22a55c05e71ea9ad2b584"
+        },
+        {
+          "id": 173451779,
+          "tournament_id": 7238167,
+          "identifier": 2,
+          "raw_identifier": "B",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167648,
+            "seed": 4,
+            "display_name": "Boo Bees",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167653,
+            "seed": 5,
+            "display_name": "Sting Operation",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            1
+          ],
+          "winner_id": 105167653,
+          "loser_id": 105167648,
+          "md5": "125558aeb254493afc8ea506c1922bfb"
+        },
+        {
+          "id": 173451780,
+          "tournament_id": 7238167,
+          "identifier": 3,
+          "raw_identifier": "C",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167607,
+            "seed": 2,
+            "display_name": "Queen's Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167666,
+            "seed": 7,
+            "display_name": "Too Spicy",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            0
+          ],
+          "winner_id": 105167607,
+          "loser_id": 105167666,
+          "md5": "6ed03271c0aea87b0e35cdf51ea3a3a8"
+        },
+        {
+          "id": 173451781,
+          "tournament_id": 7238167,
+          "identifier": 4,
+          "raw_identifier": "D",
+          "round": 1,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167645,
+            "seed": 3,
+            "display_name": "You Best Not Miss",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167659,
+            "seed": 6,
+            "display_name": "This Gate Was Made For Me",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": null,
+          "player2_prereq_identifier": null,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            0
+          ],
+          "winner_id": 105167645,
+          "loser_id": 105167659,
+          "md5": "93e6fb7af047837bda6e421e154a73db"
+        }
+      ],
+      "2": [
+        {
+          "id": 173451782,
+          "tournament_id": 7238167,
+          "identifier": 5,
+          "raw_identifier": "E",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              1,
+              0
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167604,
+            "seed": 1,
+            "display_name": "Fire Nation",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167653,
+            "seed": 5,
+            "display_name": "Sting Operation",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 1,
+          "player2_prereq_identifier": 2,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            1,
+            0
+          ],
+          "winner_id": 105167604,
+          "loser_id": 105167653,
+          "md5": "e40db7e9ca1d9534e6604c215c80ede2"
+        },
+        {
+          "id": 173451783,
+          "tournament_id": 7238167,
+          "identifier": 6,
+          "raw_identifier": "F",
+          "round": 2,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167607,
+            "seed": 2,
+            "display_name": "Queen's Tribe",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167645,
+            "seed": 3,
+            "display_name": "You Best Not Miss",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 3,
+          "player2_prereq_identifier": 4,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            1
+          ],
+          "winner_id": 105167645,
+          "loser_id": 105167607,
+          "md5": "70ae9d957bf92e000a9938f161e6ea07"
+        }
+      ],
+      "3": [
+        {
+          "id": 173451784,
+          "tournament_id": 7238167,
+          "identifier": 7,
+          "raw_identifier": "G",
+          "round": 3,
+          "state": "complete",
+          "underway_at": null,
+          "games": [
+            [
+              0,
+              1
+            ]
+          ],
+          "editable_by_user_ids": [],
+          "has_attachment": false,
+          "is_group_match": false,
+          "forfeited": false,
+          "station": null,
+          "queued_for_station": null,
+          "scheduled_time": null,
+          "shareable": false,
+          "has_chat": false,
+          "player1": {
+            "id": 105167604,
+            "seed": 1,
+            "display_name": "Fire Nation",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player2": {
+            "id": 105167645,
+            "seed": 3,
+            "display_name": "You Best Not Miss",
+            "portrait_url": null,
+            "participant_id": null,
+            "quick_added": false,
+            "team_members": null,
+            "active": true,
+            "misc": null,
+            "integration_uids": null
+          },
+          "player1_prereq_identifier": 5,
+          "player2_prereq_identifier": 6,
+          "player1_is_prereq_match_loser": false,
+          "player2_is_prereq_match_loser": false,
+          "player1_placeholder_text": null,
+          "player2_placeholder_text": null,
+          "scores": [
+            0,
+            1
+          ],
+          "winner_id": 105167645,
+          "loser_id": 105167604,
+          "md5": "bd06b40dee455ec05ee9311e51e05f2d"
+        }
+      ]
+    },
+    "groups": []
+  },
+  "ThemeStore": {
+    "options": {
+      "hideSeeds": false,
+      "hideIdentifiers": null,
+      "showStationAndTime": false,
+      "participantsPerMatch": 2
+    }
+  },
+  "BracketSettingsStore": {
+    "panOnSingleClick": false,
+    "zoomScaleOnDoubleClick": null,
+    "use100vh": false,
+    "showDetailsOnHover": true
+  }
+}
