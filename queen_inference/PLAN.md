@@ -107,6 +107,8 @@ their mentions per game. Captains often queen: 5 of the 10 known draft queens ar
 - **Free transcripts exist for most videos.** `yt-dlp --skip-download --write-auto-subs
   --sub-langs en-orig,en --sub-format json3` returned word-timed captions for 7 of the 10
   trial videos, at one small request each. b9Xy_2YAjSM and both FPKQL videos have none.
+  `fetch_captions.py` fetches them slowly for every tournament video into
+  `cache/youtube_captions/` (resumable; 23 of 676 attempted so far, 12 with captions).
   `captions_to_transcripts.py` converts them for `score_queens.py`, so they make a free
   baseline to compare whisper against.
 - **HiveMind clocks are accurate.** Caster "queen"/"egg" words cluster right after

@@ -1,11 +1,13 @@
 """Slowly download YouTube auto-captions (json3, word-timed) for every HiveMind tournament video.
 
-    python queen_inference/fetch_captions.py                      # all videos in the cache
+    python queen_inference/fetch_captions.py                      # every HiveMind tournament video
     python queen_inference/fetch_captions.py --min-delay 30 --max-delay 60
 
-Writes <out>/<video_id>.<lang>.json3.gz and appends one JSON line per attempt to
-<out>/status.jsonl ({video_id, status: ok|none|error, lang, at, detail}). Videos with an
-ok or none status are skipped on rerun, so it can be stopped and restarted any time.
+Writes cache/youtube_captions/<video_id>.<lang>.json3.gz (this repo) and appends one JSON
+line per attempt to status.jsonl there ({video_id, status: ok|none|error, lang, at, detail}).
+That folder is the cache: a video with a caption file, or an ok/none status, is never asked
+for again, so it can be stopped and restarted any time. Progress goes to fetch.log there
+(not committed).
 On signs of rate limiting (HTTP 429, "confirm you're not a bot") it backs off 15, 30, 60
 minutes and gives up after 3 strikes in a row.
 
@@ -27,12 +29,13 @@ from pathlib import Path
 
 from build_manifest import VIDEOS, yt_id
 
-DEFAULT_OUT = Path.home() / "kq_stream_highlights" / "cache" / "yt_captions"
+DEFAULT_OUT = Path(__file__).resolve().parents[1] / "cache" / "youtube_captions"
 BLOCKED = ("HTTP Error 429", "Too Many Requests", "confirm you", "not a bot", "Sign in to confirm")
 
 
 def done_ids(status: Path) -> set[str]:
-    out = set()
+    """Videos not to fetch again: a caption file is cached, or YouTube said it has none."""
+    out = {p.name.split(".")[0] for p in status.parent.glob("*.json3.gz")}
     if status.exists():
         for line in status.open():
             r = json.loads(line)
