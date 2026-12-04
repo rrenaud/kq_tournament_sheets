@@ -39,11 +39,32 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9 ]+", "", s.lower().replace("-", " ").replace("_", " ")).strip()
 
 
-def variants(name: str) -> set[str]:
+try:  # English word frequency, to drop name words casters say for other reasons ("will")
+    from wordfreq import zipf_frequency
+except ImportError:  # pip install wordfreq; without it only the COMMON list applies
+    def zipf_frequency(word: str, lang: str) -> float:
+        return 0.0
+MAX_ZIPF_NAME, MAX_ZIPF_ALIAS = 5.3, 4.6  # "will" 6.5, "given" 5.4 / "hero" 4.7, "dan" 4.5
+
+
+def variants(name: str, alias: bool = False) -> set[str]:
+    """Strings to listen for: the whole name and each 3+ letter word of it, minus common
+    words. Aliases (mined, sometimes jokes like "Keith until 10 pm") get a stricter cut."""
+    limit = MAX_ZIPF_ALIAS if alias else MAX_ZIPF_NAME
     n = norm(name)
     out = {n} if len(n) >= 3 else set()
     out |= {w for w in n.split() if len(w) >= 3 and w not in COMMON}
-    return out
+    return {v for v in out if zipf_frequency(v, "en") < limit}
+
+
+def player_variants(p: dict | str) -> set[str]:
+    if isinstance(p, str):
+        return variants(p)
+    return variants(p["name"]).union(*(variants(a, alias=True) for a in p.get("aliases", [])))
+
+
+def pool_name(p: dict | str) -> str:
+    return p if isinstance(p, str) else p["name"]
 
 
 def load_words(path: Path) -> tuple[list[float], list[str]]:
@@ -64,6 +85,8 @@ def mentions(times, words, variant_to_players: dict[str, set], min_ratio: float)
         by_len[len(v.split())].append(v)
     hits = []
     for i in range(len(words)):
+        if i and words[i - 1] == "team":  # "team Brian Aston" names the team, not the player
+            continue
         players = set()
         for n, vs in by_len.items():
             if i + n > len(words):
@@ -106,12 +129,12 @@ def main() -> None:
         for g in v["games"]:
             for side in ("blue_team_id", "gold_team_id"):
                 for p in T[str(g["tournament_id"])]["teams"].get(str(g[side]), {}).get("players", []):
-                    for var in variants(p["name"]):
+                    for var in player_variants(p):
                         var_to_players[var].add((g["tournament_id"], g[side], p["name"]))
         for tid in {g["tournament_id"] for g in v["games"]}:
-            for name in T[str(tid)].get("candidate_pool", []):
-                for var in variants(name):
-                    var_to_players[var].add((tid, None, name))  # team unknown: draft pool
+            for p in T[str(tid)].get("candidate_pool", []):
+                for var in player_variants(p):
+                    var_to_players[var].add((tid, None, pool_name(p)))  # team unknown: draft pool
         hits = mentions(times, words, var_to_players, args.min_ratio)  # already in time order
         hit_t = [h[0] for h in hits]
 
@@ -147,7 +170,7 @@ def main() -> None:
 
     # A pool player belongs to one team: keep their mentions only on the team with the most
     # per game (their own team has them in every game; an opponent, only in shared games).
-    pool_names = {(int(tid), n) for tid, t in T.items() for n in t.get("candidate_pool", [])}
+    pool_names = {(int(tid), pool_name(p)) for tid, t in T.items() for p in t.get("candidate_pool", [])}
     best_team = {}
     for (tid, team), counts in team_counts.items():
         for name, c in counts.items():
@@ -164,7 +187,7 @@ def main() -> None:
         ranked = counts.most_common() + [("", 0), ("", 0)]
         (top, n1), (_, n2) = ranked[0], ranked[1]
         conf = "high" if n1 >= args.min_mentions and n1 >= args.ratio * max(n2, 1) else "low"
-        known = next(iter(info["known_queens"]), "")
+        known = next(iter(info["known_queens"]), "") or next(iter(info.get("sheet_queens", [])), "")
         verdict = "" if not known else ("right" if norm(known) == norm(top) else "wrong")
         if verdict:
             (right if verdict == "right" else wrong)[conf] += 1

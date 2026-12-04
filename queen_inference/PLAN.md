@@ -50,7 +50,7 @@ their mentions per game. Captains often queen: 5 of the 10 known draft queens ar
    ```bash
    git clone https://github.com/rrenaud/kq_tournament_sheets && cd kq_tournament_sheets
    python -m venv .venv && . .venv/bin/activate
-   pip install -U yt-dlp faster-whisper rapidfuzz
+   pip install -U yt-dlp faster-whisper rapidfuzz wordfreq
    ```
 
 2. **Download audio first** (network-bound, resumable, about 3 GB). Downloads sleep 5–10 s of
@@ -101,6 +101,31 @@ their mentions per game. Captains often queen: 5 of the 10 known draft queens ar
      them if under about 50 MB in total, otherwise put them on Drive and commit only a pointer;
    - a short `NOTES.md` covering the model used, wall time per hour of audio, which streams
      had no casting, and the accuracy lines the scorer printed.
+
+## Findings so far (2026-12-03, from YouTube auto-captions, no audio)
+
+- **Free transcripts exist for most videos.** `yt-dlp --skip-download --write-auto-subs
+  --sub-langs en-orig,en --sub-format json3` returned word-timed captions for 7 of the 10
+  trial videos, at one small request each. b9Xy_2YAjSM and both FPKQL videos have none.
+  `captions_to_transcripts.py` converts them for `score_queens.py`, so they make a free
+  baseline to compare whisper against.
+- **HiveMind clocks are accurate.** Caster "queen"/"egg" words cluster right after
+  HiveMind queen deaths at an offset of -1 s (25 and 18 hits, against nulls of 12 and 4).
+  Game windows need no offset search beyond a few seconds.
+- **Aliases matter most.** `aliases.py` adds every name a linked HiveMind user has
+  registered under (Von Ghoul is also "Dan", Corene is also "C-5") and the team sheet's
+  spelling ("Keef"). The scorer drops name words that are common English (wordfreq) and
+  skips "team <name>". On Spring Queening 2026 the most-mentioned player matched the known
+  queen for 7 of 12 teams with aliases, against 4 of 12 without.
+- **What still fails:**
+  - queens too rarely named in the auto-captions; whisper with hotwords should help;
+  - a loud drone outranks the queen (Alec 17 vs Jacobee 11);
+  - draft teams, where pool-player attribution gets about 3 of 8 right.
+- **Next signal to add.** Names said 0-5 s after their own side's queen dies are
+  over-represented for known queens (lift 1.4-2.4, against about 0 for most drones), but
+  counts were only 1-5 per player from the captions. It is worth combining with mention
+  share once whisper transcripts are in. HiveMind events per game come from
+  `kq_stream_highlights/hivemind_api.fetch_game_events` (66 games in 9 s).
 
 ## Checks and pass bar
 

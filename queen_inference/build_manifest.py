@@ -24,6 +24,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from fetch_match_games import games_for_match  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import aliases  # noqa: E402
+
 VIDEOS = Path.home() / "kq_stream_highlights/cache/tournament_videos/all_videos.jsonl"
 HM = ROOT / "cache" / "hivemind"
 BRACKET_STAGES = {"double_elim", "single_elim", None}  # None: older/challonge-linked brackets
@@ -58,6 +61,22 @@ def load(p: Path) -> list:
     return d if isinstance(d, list) else d.get("results", [])
 
 
+def pool(tid: int, exclude: set[str]) -> list[dict]:
+    """Players (with aliases) of the companion events of a draft tournament."""
+    out = {}
+    for pt in POOLS.get(tid, []):
+        players = load(HM / "players_by_tournament" / f"{pt}.json")
+        teams = {t["id"]: t["name"] for t in load(HM / "teams_by_tournament" / f"{pt}.json")}
+        roster = defaultdict(list)
+        for p in players:
+            roster[p.get("team")].append({"player_id": p["id"], "name": p["name"].strip()})
+        aliases.attach(pt, roster, teams, {p["id"]: p.get("user") for p in players})
+        for p in (p for r in roster.values() for p in r):
+            if p["name"] not in exclude:
+                out.setdefault(p["name"], {"name": p["name"], "aliases": p["aliases"]})
+    return sorted(out.values(), key=lambda p: p["name"])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tournaments", type=int, nargs="+", default=TRIAL_TOURNAMENTS)
@@ -88,6 +107,7 @@ def main() -> None:
             roster[p["team"]].append({"player_id": p["id"], "name": p["name"].strip()})
             if p.get("user"):
                 user_to_player[p["user"]] = p
+        sheet_queens = aliases.attach(tid, roster, teams, {p["id"]: p.get("user") for p in players})
         queen_counts = defaultdict(Counter)  # team -> player name -> games signed in as queen
         matches = load(HM / "matches_by_tournament" / f"{tid}.json")
         tname = matches[0]["tournament"]["name"] if matches else str(tid)
@@ -120,12 +140,11 @@ def main() -> None:
                     n_games += 1
         tournaments[str(tid)] = {
             "name": tname, "bracket_games_on_video": n_games,
-            "candidate_pool": sorted({p["name"].strip() for pt in POOLS.get(tid, [])
-                                      for p in load(HM / "players_by_tournament" / f"{pt}.json")}
-                                     - {p["name"] for r in roster.values() for p in r}),
+            "candidate_pool": pool(tid, {p["name"] for r in roster.values() for p in r}),
             "teams": {str(t): {"name": teams.get(t, str(t)), "players": roster[t],
                                "roster_complete": len(roster[t]) >= ROSTER_COMPLETE,
-                               "known_queens": dict(queen_counts[t].most_common())}
+                               "known_queens": dict(queen_counts[t].most_common()),
+                               "sheet_queens": sheet_queens.get(t, [])}
                       for t in sorted(set(roster) | set(teams))}}
         known = sum(1 for t in roster if queen_counts[t])
         print(f"{tid} {tname}: {n_games} bracket games on video, {known}/{len(roster)} teams with a known queen")
